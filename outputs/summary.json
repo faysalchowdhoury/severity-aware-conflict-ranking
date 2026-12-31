@@ -1,0 +1,74 @@
+[
+  {
+    "site": "Lankershim",
+    "smooth": 5,
+    "periods": 2,
+    "rows": 1607319,
+    "vehicles": 2442,
+    "encounters": 18178,
+    "conflicts": 1782,
+    "conflicts_beyond_radius": 169,
+    "overlap_encounters_excluded": 1019,
+    "head_on_share": 0.022
+  },
+  {
+    "site": "Peachtree",
+    "smooth": 5,
+    "periods": 2,
+    "rows": 873887,
+    "vehicles": 2337,
+    "encounters": 6360,
+    "conflicts": 955,
+    "conflicts_beyond_radius": 10,
+    "overlap_encounters_excluded": 992,
+    "head_on_share": 0.117
+  },
+  {
+    "site": "Lankershim",
+    "smooth": 0,
+    "periods": 2,
+    "rows": 1607319,
+    "vehicles": 2442,
+    "encounters": 19144,
+    "conflicts": 1985,
+    "conflicts_beyond_radius": 181,
+    "overlap_encounters_excluded": 1207,
+    "head_on_share": 0.024
+  },
+  {
+    "site": "Peachtree",
+    "smooth": 0,
+    "periods": 2,
+    "rows": 873887,
+    "vehicles": 2337,
+    "encounters": 6605,
+    "conflicts": 1008,
+    "conflicts_beyond_radius": 9,
+    "overlap_encounters_excluded": 1107,
+    "head_on_share": 0.126
+  },
+  {
+    "site": "Lankershim",
+    "smooth": 11,
+    "periods": 2,
+    "rows": 1607319,
+    "vehicles": 2442,
+    "encounters": 16097,
+    "conflicts": 1489,
+    "conflicts_beyond_radius": 131,
+    "overlap_encounters_excluded": 745,
+    "head_on_share": 0.019
+  },
+  {
+    "site": "Peachtree",
+    "smooth": 11,
+    "periods": 2,
+    "rows": 873887,
+    "vehicles": 2337,
+    "encounters": 5810,
+    "conflicts": 836,
+    "conflicts_beyond_radius": 7,
+    "overlap_encounters_excluded": 795,
+    "head_on_share": 0.087
+  }
+]
