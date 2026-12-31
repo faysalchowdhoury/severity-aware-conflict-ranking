@@ -1,4 +1,4 @@
-# conflict-severity-prioritisation
+# severity-aware-conflict-ranking
 
 Does ranking intersection locations by **potential collision severity** as well as TTC change
 which locations come first? Tested on real vehicle trajectories from two signalised arterials.
