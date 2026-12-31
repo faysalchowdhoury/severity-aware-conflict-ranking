@@ -20,6 +20,7 @@ SITES = {"lankershim": "Lankershim", "peachtree": "Peachtree"}
 SCENARIOS = {"TTC only": (0, 0), "k=1, no braking": (1, 0), "k=2, no braking": (2, 0),
              "k=4, no braking": (4, 0), "k=2, 4 m/s2": (2, 4), "k=2, 8 m/s2": (2, 8)}
 SMOOTH = [5, 0, 11]  # frames; the first is the main analysis
+MAX_ANGLE = 150  # degrees; near-head-on pairs are treated as tracking or heading errors
 RADIUS = 250 * FT  # conflicts farther than this from every intersection are excluded
 DATA = ROOT / "data" / "ngsim"
 URL = "https://data.transportation.gov/resource/8ect-6jqj.csv"
@@ -85,7 +86,7 @@ def analyse(site, smooth):
     conf = pd.concat(parts, ignore_index=True)
     conf["zone"] = [f"{SITES[site]} I{i}: {zone_of(x, y)}"
                     for i, x, y in zip(conf["intersection"], conf["rx"], conf["ry"])]
-    stats["head_on_share"] = round(float((conf["angle"] > 150).mean()), 3)
+    stats["head_on_removed"] = int((conf["angle"] > MAX_ANGLE).sum())
     background = (np.concatenate(positions), mid[["local_x", "local_y"]])
     return pd.concat(kept, ignore_index=True), conf, stats, background
 
@@ -109,18 +110,17 @@ def compare(base, other):
                 rank_correlation=round(float(j["rank"].rank().corr(j["rank_s"].rank())), 2))
 
 
-def head_on_check(c, out):
-    """Repeat the comparison without near-head-on conflicts, which are likely tracking errors."""
-    f = c[c["angle"] <= 150]
-    base = rank_zones(f, 0, 0)
+def with_head_on_check(c_all, out):
+    """Repeat the comparison with the removed near-head-on conflicts put back."""
+    base = rank_zones(c_all, 0, 0)
     rows = []
     for n, p in SCENARIOS.items():
-        r = rank_zones(f, *p)
-        top = bootstrap_top(f, *p)
-        rows.append(dict(scenario=n, conflicts=len(f), **compare(base, r),
+        r = rank_zones(c_all, *p)
+        top = bootstrap_top(c_all, *p)
+        rows.append(dict(scenario=n, conflicts=len(c_all), **compare(base, r),
                          bootstrap_top_share=round(float(top[r.index[0]]), 2)))
     table = pd.DataFrame(rows)
-    table.to_csv(out / "sensitivity_without_head_on.csv", index=False)
+    table.to_csv(out / "sensitivity_with_head_on.csv", index=False)
     print(table.to_string(index=False), flush=True)
 
 
@@ -132,7 +132,9 @@ def main():
     for smooth in SMOOTH:
         parts = [analyse(s, smooth) for s in SITES]
         events = pd.concat([p[0] for p in parts], ignore_index=True)
-        c = pd.concat([p[1] for p in parts], ignore_index=True)
+        c_all = pd.concat([p[1] for p in parts], ignore_index=True)
+        c = c_all[c_all["angle"] <= MAX_ANGLE].reset_index(drop=True)
+        events = events[events["angle"] <= MAX_ANGLE].reset_index(drop=True)
         stats += [p[2] for p in parts]
         ranks = {n: rank_zones(c, *p) for n, p in SCENARIOS.items()}
         for n, r in ranks.items():
@@ -160,7 +162,7 @@ def main():
         fig_ttc_pet(events, assets / "fig2_ttc_pet_distribution.png", label)
         fig_countermeasures(ranking, assets / "fig3_countermeasure_impact.png", label)
         fig_ranks(ranks, assets / "fig4_severity_rank_change.png", label)
-        head_on_check(c, out)
+        with_head_on_check(c_all, out)
         print(types.to_string(), flush=True)
         for n, r in ranks.items():
             print(n, "|", "; ".join(f"{z} ({s:.0%})" for z, s in zip(r.index[:3], r["share"][:3])), flush=True)

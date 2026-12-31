@@ -9,7 +9,7 @@
     "conflicts": 1782,
     "conflicts_beyond_radius": 169,
     "overlap_encounters_excluded": 1019,
-    "head_on_share": 0.022
+    "head_on_removed": 40
   },
   {
     "site": "Peachtree",
@@ -21,7 +21,7 @@
     "conflicts": 955,
     "conflicts_beyond_radius": 10,
     "overlap_encounters_excluded": 992,
-    "head_on_share": 0.117
+    "head_on_removed": 112
   },
   {
     "site": "Lankershim",
@@ -33,7 +33,7 @@
     "conflicts": 1985,
     "conflicts_beyond_radius": 181,
     "overlap_encounters_excluded": 1207,
-    "head_on_share": 0.024
+    "head_on_removed": 48
   },
   {
     "site": "Peachtree",
@@ -45,7 +45,7 @@
     "conflicts": 1008,
     "conflicts_beyond_radius": 9,
     "overlap_encounters_excluded": 1107,
-    "head_on_share": 0.126
+    "head_on_removed": 127
   },
   {
     "site": "Lankershim",
@@ -57,7 +57,7 @@
     "conflicts": 1489,
     "conflicts_beyond_radius": 131,
     "overlap_encounters_excluded": 745,
-    "head_on_share": 0.019
+    "head_on_removed": 29
   },
   {
     "site": "Peachtree",
@@ -69,6 +69,6 @@
     "conflicts": 836,
     "conflicts_beyond_radius": 7,
     "overlap_encounters_excluded": 795,
-    "head_on_share": 0.087
+    "head_on_removed": 73
   }
 ]

@@ -1,0 +1,7 @@
+scenario,conflicts,top_zone,top_changed,top5_shared,rank_correlation,bootstrap_top_share
+TTC only,2737,"Lankershim I4: South leg, upstream",False,5,1.0,1.0
+"k=1, no braking",2737,"Lankershim I4: South leg, upstream",False,4,0.94,0.9
+"k=2, no braking",2737,Lankershim I4: Box NE quadrant,True,2,0.83,0.31
+"k=4, no braking",2737,"Lankershim I2: North leg, upstream",True,0,0.64,0.28
+"k=2, 4 m/s2",2737,Lankershim I4: Box NE quadrant,True,2,0.78,0.47
+"k=2, 8 m/s2",2737,Lankershim I4: Box NW quadrant,True,2,0.75,0.64

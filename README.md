@@ -28,26 +28,27 @@ different times of day appear on the road at once and produce conflicts that nev
 - `k` is a sensitivity parameter, not a fitted injury model.
 
 Conflicts (TTC <= 1.5 s, PET <= 5 s where observed) within 250 ft of an intersection centre are
-assigned to that intersection, then to a quadrant, stop-bar area or upstream zone.
+assigned to that intersection, then to a quadrant, stop-bar area or upstream zone. Pairs whose
+headings differ by more than 150 degrees are removed (see Data quality).
 
 ## Results
 
-2,737 conflicts (1,782 Lankershim, 955 Peachtree), position smoothing 5 frames:
+2,585 conflicts (1,742 Lankershim, 843 Peachtree), position smoothing 5 frames:
 
 | Scoring | Top zone changes | Top-5 zones shared with TTC only | Rank correlation | Top zone holds in bootstrap |
 |---|---|---|---|---|
 | TTC only | (baseline) | 5 | 1.00 | 100% |
-| k=1, no braking | no | 4 | 0.94 | 90% |
-| k=2, no braking | yes | 2 | 0.83 | 31% |
-| k=4, no braking | yes | 0 | 0.64 | 28% |
-| k=2, 4 m/s2 | yes | 2 | 0.78 | 47% |
-| k=2, 8 m/s2 | yes | 2 | 0.75 | 64% |
+| k=1, no braking | no | 3 | 0.96 | 91% |
+| k=2, no braking | yes | 3 | 0.87 | 41% |
+| k=4, no braking | yes | 2 | 0.66 | 34% |
+| k=2, 4 m/s2 | yes | 2 | 0.79 | 48% |
+| k=2, 8 m/s2 | yes | 2 | 0.75 | 65% |
 
 - TTC only gives a stable first place. Squaring Delta-V moves it, but the new first place is
-  much less certain, because a few high-speed conflicts carry much of the score.
+  much less certain.
 - With `k >= 2` the first place also differs from TTC only at smoothing 0 and 11
   (`outputs/sensitivity.csv`). Which zone takes over depends on `k`, braking and smoothing.
-- Median Delta-V: crossing 5.7 m/s, lane-change 2.5 m/s, rear-end 1.8 m/s.
+- Median Delta-V: crossing 4.8 m/s (only 26 conflicts), lane-change 2.5 m/s, rear-end 1.8 m/s.
 
 ![Rank change](assets/fig4_severity_rank_change.png)
 
@@ -62,11 +63,13 @@ step with no published equivalence. Treat them as screening placeholders.
 
 ## Data quality
 
-- 152 conflicts have headings more than 150 degrees apart. Near-head-on events at these rates
-  are probably tracking or heading errors. Removing them does not change the pattern above
-  (`outputs/sensitivity_without_head_on.csv`).
-- About 2,000 encounters with already-overlapping footprints are excluded, against 2,737
-  conflicts retained. NGSIM positions are noisy, and no conflict here was checked against video.
+- 152 pairs with headings more than 150 degrees apart were removed (40 Lankershim, 112 Peachtree).
+  Many sit in lines between opposing lanes, which points to tracking or heading errors. The filter
+  would also remove a real conflict at such an angle. With them put back, severity weighting still
+  moves the first place (`outputs/sensitivity_with_head_on.csv`).
+- About 2,000 encounters with already-overlapping footprints are excluded. NGSIM positions are
+  noisy, and no conflict here was checked against video.
+- Side streets were recorded only near each junction, so their conflicts are under-counted.
 
 ## Limitations
 

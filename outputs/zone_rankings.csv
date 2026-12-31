@@ -1,415 +1,415 @@
 scenario,zone,conflicts,score,share,rank
-TTC only,"Lankershim I4: South leg, upstream",226,343.0,0.08137603795966786,1
-TTC only,"Lankershim I3: South leg, stop-bar area",150,253.0,0.06002372479240806,2
-TTC only,"Lankershim I4: South leg, stop-bar area",148,226.0,0.05361803084223013,3
-TTC only,"Peachtree I2: North leg, stop-bar area",132,220.0,0.05219454329774614,4
-TTC only,"Lankershim I3: North leg, upstream",136,198.0,0.04697508896797153,5
-TTC only,Lankershim I4: Box NE quadrant,108,189.0,0.044839857651245554,6
-TTC only,"Lankershim I2: North leg, upstream",124,172.0,0.040806642941874256,7
-TTC only,"Peachtree I1: North leg, stop-bar area",95,145.0,0.03440094899169632,8
-TTC only,Lankershim I4: Box NW quadrant,77,142.0,0.03368920521945433,9
-TTC only,"Lankershim I2: North leg, stop-bar area",92,117.0,0.027758007117437724,10
-TTC only,"Lankershim I2: South leg, stop-bar area",87,102.0,0.024199288256227757,11
-TTC only,"Peachtree I2: South leg, stop-bar area",66,102.0,0.024199288256227757,11
-TTC only,"Peachtree I5: South leg, stop-bar area",62,100.0,0.02372479240806643,13
-TTC only,"Peachtree I3: South leg, stop-bar area",51,90.0,0.021352313167259787,14
-TTC only,"Lankershim I3: South leg, upstream",62,88.0,0.02087781731909846,15
-TTC only,Peachtree I3: Box SE quadrant,54,88.0,0.02087781731909846,15
-TTC only,"Lankershim I4: North leg, stop-bar area",64,87.0,0.020640569395017794,17
-TTC only,Lankershim I3: Box SW quadrant,50,79.0,0.01874258600237248,18
-TTC only,Peachtree I3: Box NE quadrant,37,73.0,0.017319098457888493,19
-TTC only,"Lankershim I1: North leg, stop-bar area",54,71.0,0.016844602609727165,20
-TTC only,"Peachtree I2: North leg, upstream",45,70.0,0.0166073546856465,21
-TTC only,Lankershim I3: Box SE quadrant,39,68.0,0.01613285883748517,22
-TTC only,Lankershim I3: Box NE quadrant,48,67.0,0.01589561091340451,23
-TTC only,"Peachtree I1: North leg, upstream",42,66.0,0.015658362989323844,24
-TTC only,Lankershim I3: Box NW quadrant,32,62.0,0.014709371293001186,25
-TTC only,Lankershim I4: Box SE quadrant,45,61.0,0.014472123368920523,26
-TTC only,"Lankershim I3: North leg, stop-bar area",35,53.0,0.012574139976275208,27
-TTC only,"Peachtree I3: North leg, stop-bar area",31,51.0,0.012099644128113879,28
-TTC only,Peachtree I5: Box SE quadrant,29,51.0,0.012099644128113879,28
-TTC only,Lankershim I1: Box NE quadrant,37,50.0,0.011862396204033215,30
-TTC only,Lankershim I2: Box NW quadrant,27,50.0,0.011862396204033215,30
-TTC only,"Peachtree I3: South leg, upstream",27,41.0,0.009727164887307236,32
-TTC only,"Peachtree I2: South leg, upstream",25,37.0,0.008778173190984579,33
-TTC only,Lankershim I1: Box NW quadrant,23,37.0,0.008778173190984579,33
-TTC only,Peachtree I3: Box NW quadrant,23,36.0,0.008540925266903915,35
-TTC only,"Peachtree I4: South leg, stop-bar area",21,36.0,0.008540925266903915,35
-TTC only,Peachtree I1: Box NW quadrant,23,35.0,0.00830367734282325,37
-TTC only,"Lankershim I2: South leg, upstream",23,34.0,0.008066429418742586,38
-TTC only,Lankershim I2: Box SE quadrant,22,31.0,0.007354685646500593,39
-TTC only,Peachtree I2: Box NW quadrant,20,28.0,0.0066429418742586,40
-TTC only,Peachtree I1: Box SE quadrant,16,25.0,0.005931198102016607,41
-TTC only,"Peachtree I1: South leg, stop-bar area",17,24.0,0.0056939501779359435,42
-TTC only,"Lankershim I1: North leg, upstream",20,23.0,0.005456702253855279,43
-TTC only,Lankershim I2: Box NE quadrant,17,23.0,0.005456702253855279,43
-TTC only,Lankershim I4: Box SW quadrant,16,22.0,0.005219454329774615,45
-TTC only,Peachtree I2: Box NE quadrant,16,22.0,0.005219454329774615,45
-TTC only,Peachtree I4: Box SE quadrant,12,20.0,0.004744958481613286,47
-TTC only,Peachtree I1: Box NE quadrant,9,20.0,0.004744958481613286,47
-TTC only,Peachtree I4: Box SW quadrant,10,18.0,0.004270462633451958,49
-TTC only,Peachtree I5: Box NE quadrant,7,18.0,0.004270462633451958,49
-TTC only,Peachtree I2: Box SE quadrant,14,16.0,0.0037959667852906285,51
-TTC only,"Peachtree I5: South leg, upstream",11,15.0,0.0035587188612099642,52
-TTC only,Peachtree I3: Box SW quadrant,10,14.0,0.0033214709371293,53
-TTC only,Peachtree I5: Box SW quadrant,5,13.0,0.0030842230130486356,54
-TTC only,Peachtree I4: Box NW quadrant,7,12.0,0.0028469750889679717,55
-TTC only,Peachtree I5: Box NW quadrant,5,11.0,0.0026097271648873074,56
-TTC only,Lankershim I2: Box SW quadrant,10,10.0,0.002372479240806643,57
-TTC only,"Peachtree I4: South leg, upstream",7,10.0,0.002372479240806643,57
-TTC only,"Peachtree I4: North leg, stop-bar area",7,9.0,0.002135231316725979,59
-TTC only,"Lankershim I2: East leg, stop-bar area",5,9.0,0.002135231316725979,59
-TTC only,"Peachtree I3: North leg, upstream",6,7.0,0.00166073546856465,61
-TTC only,Lankershim I1: Box SE quadrant,3,6.0,0.0014234875444839859,62
-TTC only,Peachtree I4: Box NE quadrant,4,5.0,0.0011862396204033216,63
-TTC only,Peachtree I1: Box SW quadrant,3,4.0,0.0009489916963226571,64
-TTC only,Peachtree I2: Box SW quadrant,3,4.0,0.0009489916963226571,64
-TTC only,"Peachtree I5: North leg, stop-bar area",2,2.0,0.00047449584816132857,66
-TTC only,Lankershim I1: Box SW quadrant,1,2.0,0.00047449584816132857,66
-TTC only,"Lankershim I2: West leg, stop-bar area",1,1.0,0.00023724792408066428,68
-TTC only,"Peachtree I1: South leg, upstream",1,1.0,0.00023724792408066428,68
-"k=1, no braking","Lankershim I4: South leg, upstream",226,764.2084478799964,0.0746103633925161,1
-"k=1, no braking","Lankershim I3: South leg, stop-bar area",150,632.8841986839092,0.06178905792023217,2
-"k=1, no braking",Lankershim I4: Box NE quadrant,108,616.7597958428724,0.060214817856811695,3
-"k=1, no braking","Lankershim I4: South leg, stop-bar area",148,523.1543583182009,0.05107603415374552,4
-"k=1, no braking","Peachtree I2: North leg, stop-bar area",132,443.5731139786358,0.04330644514190572,5
-"k=1, no braking",Lankershim I4: Box NW quadrant,77,432.19200480140137,0.0421952971378775,6
-"k=1, no braking","Lankershim I3: North leg, upstream",136,429.1850882951246,0.04190172915410733,7
-"k=1, no braking","Lankershim I2: North leg, upstream",124,423.6617201958954,0.04136247772057851,8
-"k=1, no braking","Peachtree I1: North leg, stop-bar area",95,420.3076486270787,0.04103501667341509,9
-"k=1, no braking","Lankershim I2: North leg, stop-bar area",92,336.4431471658711,0.03284724938673958,10
-"k=1, no braking",Lankershim I3: Box SE quadrant,39,283.92475727520656,0.027719831382656438,11
-"k=1, no braking","Peachtree I2: South leg, stop-bar area",66,256.89412018557755,0.02508080578488506,12
-"k=1, no braking",Peachtree I3: Box NE quadrant,37,251.05179593240132,0.024510414372966468,13
-"k=1, no braking","Lankershim I4: North leg, stop-bar area",64,230.67461697499354,0.022520971922880825,14
-"k=1, no braking","Peachtree I1: North leg, upstream",42,204.62358377638415,0.019977585940835305,15
-"k=1, no braking",Peachtree I3: Box SE quadrant,54,201.24813627551708,0.019648037942052124,16
-"k=1, no braking","Lankershim I3: South leg, upstream",62,190.91019235291543,0.018638735107286964,17
-"k=1, no braking","Peachtree I3: South leg, stop-bar area",51,188.74424139426867,0.018427271352125258,18
-"k=1, no braking","Peachtree I5: South leg, stop-bar area",62,177.30298893657573,0.017310251505116142,19
-"k=1, no braking","Lankershim I2: South leg, stop-bar area",87,172.987933374269,0.016888968719698468,20
-"k=1, no braking",Lankershim I3: Box NE quadrant,48,170.14947005748218,0.016611846973492585,21
-"k=1, no braking",Lankershim I4: Box SE quadrant,45,167.4145396035805,0.016344833234525246,22
-"k=1, no braking",Lankershim I3: Box SW quadrant,50,161.74932836170845,0.015791733526423334,23
-"k=1, no braking",Peachtree I5: Box SE quadrant,29,140.50160586731866,0.013717299121821333,24
-"k=1, no braking","Lankershim I1: North leg, stop-bar area",54,123.90825805086281,0.012097275535431206,25
-"k=1, no braking","Peachtree I3: North leg, stop-bar area",31,123.779652599892,0.012084719668693787,26
-"k=1, no braking","Peachtree I4: South leg, stop-bar area",21,121.22683417029725,0.011835485691713353,27
-"k=1, no braking","Peachtree I2: South leg, upstream",25,120.60897870274233,0.011775163902434252,28
-"k=1, no braking","Peachtree I2: North leg, upstream",45,118.36772151139334,0.011556347931521434,29
-"k=1, no braking",Lankershim I3: Box NW quadrant,32,111.06304707802154,0.010843185946136692,30
-"k=1, no braking","Lankershim I3: North leg, stop-bar area",35,108.07554155837467,0.010551513074583978,31
-"k=1, no braking",Peachtree I4: Box SE quadrant,12,97.62330148910914,0.009531051403429856,32
-"k=1, no braking",Peachtree I1: Box NW quadrant,23,92.57096753645335,0.009037787460543963,33
-"k=1, no braking",Peachtree I2: Box NE quadrant,16,88.51152369602205,0.008641460279201875,34
-"k=1, no braking",Peachtree I2: Box NW quadrant,20,80.41253534118512,0.007850748705752968,35
-"k=1, no braking",Peachtree I3: Box NW quadrant,23,76.72795653052148,0.007491019937018985,36
-"k=1, no braking",Lankershim I2: Box NW quadrant,27,74.22028581250538,0.007246193772038756,37
-"k=1, no braking",Peachtree I4: Box SW quadrant,10,71.73613427761883,0.007003663806223635,38
-"k=1, no braking",Peachtree I2: Box SE quadrant,14,68.78750820165652,0.006715786769995499,39
-"k=1, no braking",Lankershim I1: Box NE quadrant,37,62.30679914239322,0.006083069270870529,40
-"k=1, no braking",Peachtree I1: Box SE quadrant,16,58.803173069956586,0.00574100708197277,41
-"k=1, no braking",Peachtree I3: Box SW quadrant,10,58.08008769767537,0.005670411601722091,42
-"k=1, no braking",Lankershim I2: Box SE quadrant,22,57.562586456166706,0.005619887486486057,43
-"k=1, no braking",Peachtree I5: Box NE quadrant,7,54.22528544362123,0.005294063763931069,44
-"k=1, no braking","Peachtree I3: South leg, upstream",27,53.71826828409028,0.00524456321912057,45
-"k=1, no braking",Lankershim I4: Box SW quadrant,16,50.137761276827284,0.004894995074876119,46
-"k=1, no braking",Peachtree I4: Box NW quadrant,7,47.39957597183939,0.004627663561847262,47
-"k=1, no braking",Peachtree I5: Box SW quadrant,5,46.92964986597972,0.004581784250223471,48
-"k=1, no braking","Lankershim I2: South leg, upstream",23,46.908244390333934,0.004579694414235722,49
-"k=1, no braking","Lankershim I1: North leg, upstream",20,46.15799751599772,0.004506447131922095,50
-"k=1, no braking","Peachtree I1: South leg, stop-bar area",17,43.11510030816391,0.0042093663196484735,51
-"k=1, no braking","Lankershim I2: East leg, stop-bar area",5,40.50291917115315,0.003954336707740738,52
-"k=1, no braking",Lankershim I2: Box SW quadrant,10,34.319547535233156,0.0033506485307429707,53
-"k=1, no braking",Peachtree I5: Box NW quadrant,5,33.846705722429014,0.003304484556007595,54
-"k=1, no braking",Lankershim I1: Box NW quadrant,23,32.82452019444472,0.003204687656471809,55
-"k=1, no braking",Lankershim I2: Box NE quadrant,17,29.673997877049963,0.002897099307207752,56
-"k=1, no braking",Peachtree I1: Box NE quadrant,9,28.670306848554826,0.002799108042419235,57
-"k=1, no braking","Peachtree I5: South leg, upstream",11,28.156348279714937,0.0027489298015266886,58
-"k=1, no braking","Peachtree I4: North leg, stop-bar area",7,25.827030142790424,0.0025215163606849473,59
-"k=1, no braking","Peachtree I4: South leg, upstream",7,15.996620948145976,0.0015617646014048307,60
-"k=1, no braking","Peachtree I3: North leg, upstream",6,12.56454123226456,0.0012266875481422549,61
-"k=1, no braking",Lankershim I1: Box SE quadrant,3,9.998639546110788,0.0009761762409661989,62
-"k=1, no braking",Peachtree I1: Box SW quadrant,3,7.529097013121794,0.0007350725652469311,63
-"k=1, no braking","Peachtree I5: North leg, stop-bar area",2,6.112137052245417,0.0005967334800314886,64
-"k=1, no braking",Peachtree I4: Box NE quadrant,4,5.093714756241753,0.0004973039882447061,65
-"k=1, no braking",Lankershim I1: Box SW quadrant,1,4.250087530147747,0.00041493989755543624,66
-"k=1, no braking",Peachtree I2: Box SW quadrant,3,2.5795539248729957,0.00025184418761566425,67
-"k=1, no braking","Peachtree I1: South leg, upstream",1,1.1079479999999997,0.00010816996740788739,68
-"k=1, no braking","Lankershim I2: West leg, stop-bar area",1,0.09284021476491297,9.06407431148565e-06,69
-"k=2, no braking",Lankershim I4: Box NE quadrant,108,2269.9290505356653,0.059049617239669415,1
-"k=2, no braking","Lankershim I3: South leg, stop-bar area",150,2229.791987598643,0.05800549729107614,2
-"k=2, no braking","Lankershim I4: South leg, upstream",226,2221.4079288357184,0.057787395557566554,3
-"k=2, no braking","Lankershim I2: North leg, upstream",124,1911.513734118411,0.04972585126457013,4
-"k=2, no braking","Peachtree I1: North leg, stop-bar area",95,1830.175541031769,0.04760993087155207,5
-"k=2, no braking","Lankershim I2: North leg, stop-bar area",92,1708.7502172991628,0.0444511894615854,6
-"k=2, no braking",Lankershim I4: Box NW quadrant,77,1594.5080516876178,0.04147930972358181,7
-"k=2, no braking","Lankershim I4: South leg, stop-bar area",148,1578.331999272994,0.041058508155661894,8
-"k=2, no braking",Lankershim I3: Box SE quadrant,39,1354.8930980792015,0.03524599979165281,9
-"k=2, no braking","Peachtree I2: North leg, stop-bar area",132,1353.6799729680542,0.035214441724469976,10
-"k=2, no braking","Lankershim I3: North leg, upstream",136,1212.5897904529688,0.03154414142507302,11
-"k=2, no braking","Peachtree I1: North leg, upstream",42,1168.1278267655343,0.03038751411249357,12
-"k=2, no braking",Peachtree I3: Box NE quadrant,37,1136.5840370338833,0.02956693837269102,13
-"k=2, no braking","Peachtree I2: South leg, stop-bar area",66,1069.6918986259398,0.027826815628149763,14
-"k=2, no braking","Lankershim I4: North leg, stop-bar area",64,975.2632424271774,0.025370361756308517,15
-"k=2, no braking",Peachtree I4: Box SE quadrant,12,937.7300660889663,0.024393978949966016,16
-"k=2, no braking","Peachtree I2: South leg, upstream",25,761.2535167943495,0.01980314264820336,17
-"k=2, no braking",Lankershim I4: Box SE quadrant,45,711.5776118986432,0.018510880597354916,18
-"k=2, no braking","Lankershim I3: South leg, upstream",62,671.5712237743717,0.017470160005086884,19
-"k=2, no braking","Peachtree I3: South leg, stop-bar area",51,651.0245705115619,0.016935662237221052,20
-"k=2, no braking","Peachtree I4: South leg, stop-bar area",21,633.653266876486,0.016483767571014087,21
-"k=2, no braking",Lankershim I3: Box NE quadrant,48,606.8258046334699,0.015785881715688364,22
-"k=2, no braking",Peachtree I3: Box SE quadrant,54,603.738625286133,0.015705572263387448,23
-"k=2, no braking",Peachtree I2: Box NE quadrant,16,536.0004759482504,0.013943441508692,24
-"k=2, no braking",Peachtree I5: Box SE quadrant,29,529.4252964867114,0.013772395708650634,25
-"k=2, no braking","Peachtree I3: North leg, stop-bar area",31,506.8012358554482,0.013183856555689925,26
-"k=2, no braking","Peachtree I5: South leg, stop-bar area",62,486.183833744459,0.01264751833717029,27
-"k=2, no braking",Lankershim I3: Box SW quadrant,50,444.6019007427416,0.01156581174054448,28
-"k=2, no braking",Peachtree I4: Box NW quadrant,7,442.4367327481388,0.011509487362780027,29
-"k=2, no braking","Lankershim I2: South leg, stop-bar area",87,405.853870008385,0.010557825881640759,30
-"k=2, no braking",Peachtree I4: Box SW quadrant,10,389.370322710559,0.01012902518478245,31
-"k=2, no braking",Peachtree I2: Box SE quadrant,14,380.68091067836156,0.009902980033980071,32
-"k=2, no braking",Peachtree I1: Box NW quadrant,23,342.2496529583378,0.008903234664021936,33
-"k=2, no braking",Peachtree I2: Box NW quadrant,20,339.87956069236805,0.008841579414887526,34
-"k=2, no braking","Lankershim I3: North leg, stop-bar area",35,333.942059245027,0.008687122081631785,35
-"k=2, no braking",Peachtree I3: Box SW quadrant,10,320.78212393543754,0.008344781362768046,36
-"k=2, no braking","Peachtree I2: North leg, upstream",45,301.28169119815595,0.007837499829509258,37
-"k=2, no braking","Lankershim I1: North leg, stop-bar area",54,297.82886131537884,0.00774767839525625,38
-"k=2, no braking","Lankershim I2: East leg, stop-bar area",5,264.52447405549924,0.006881302717288022,39
-"k=2, no braking",Lankershim I3: Box NW quadrant,32,245.95882911759315,0.006398338623263914,40
-"k=2, no braking",Peachtree I5: Box NE quadrant,7,238.76944532495813,0.00621131499755015,41
-"k=2, no braking",Peachtree I3: Box NW quadrant,23,217.9148191389135,0.0056688056650792875,42
-"k=2, no braking",Peachtree I1: Box SE quadrant,16,205.15615106709208,0.005336903456086783,43
-"k=2, no braking",Lankershim I4: Box SW quadrant,16,199.2171892586622,0.005182408133201673,44
-"k=2, no braking",Peachtree I5: Box SW quadrant,5,197.49500359750715,0.005137607435980386,45
-"k=2, no braking",Lankershim I2: Box SW quadrant,10,157.53348769728746,0.004098054143480744,46
-"k=2, no braking",Peachtree I5: Box NW quadrant,5,144.15886179837838,0.0037501284936160588,47
-"k=2, no braking",Lankershim I2: Box SE quadrant,22,139.23816046974704,0.0036221220566140543,48
-"k=2, no braking",Lankershim I2: Box NW quadrant,27,131.04859090726728,0.0034090797379971102,49
-"k=2, no braking","Lankershim I1: North leg, upstream",20,127.87663530431072,0.003326564928024697,50
-"k=2, no braking","Peachtree I1: South leg, stop-bar area",17,114.08336682945786,0.002967748768668591,51
-"k=2, no braking",Lankershim I1: Box NE quadrant,37,107.92505953590468,0.00280754742297333,52
-"k=2, no braking","Peachtree I3: South leg, upstream",27,101.1278353015411,0.002630725381228608,53
-"k=2, no braking","Lankershim I2: South leg, upstream",23,99.76051550981494,0.0025951561151642782,54
-"k=2, no braking","Peachtree I4: North leg, stop-bar area",7,97.74721205335739,0.002542782320281541,55
-"k=2, no braking",Peachtree I1: Box NE quadrant,9,84.3859838537696,0.0021952051962955067,56
-"k=2, no braking","Peachtree I5: South leg, upstream",11,75.55520134869428,0.0019654824537593857,57
-"k=2, no braking",Lankershim I2: Box NE quadrant,17,55.28630591691827,0.0014382102393107376,58
-"k=2, no braking",Lankershim I1: Box NW quadrant,23,43.354596939054424,0.0011278204286725053,59
-"k=2, no braking",Peachtree I1: Box SW quadrant,3,29.207431697990035,0.0007597980482751661,60
-"k=2, no braking","Peachtree I3: North leg, upstream",6,28.777045220960257,0.0007486020345813721,61
-"k=2, no braking","Peachtree I4: South leg, upstream",7,27.807251587184506,0.0007233739584604852,62
-"k=2, no braking",Lankershim I1: Box SE quadrant,3,19.993946083859484,0.000520119720518965,63
-"k=2, no braking","Peachtree I5: North leg, stop-bar area",2,19.03587952256307,0.0004951967108234289,64
-"k=2, no braking",Lankershim I1: Box SW quadrant,1,9.031622006958687,0.00023494735328332496,65
-"k=2, no braking",Peachtree I4: Box NE quadrant,4,6.224803633541469,0.0001619311721950015,66
-"k=2, no braking",Peachtree I2: Box SW quadrant,3,1.6825014478142144,4.376835763883184e-05,67
-"k=2, no braking","Peachtree I1: South leg, upstream",1,1.2275487707039994,3.193328224773912e-05,68
-"k=2, no braking","Lankershim I2: West leg, stop-bar area",1,0.008619305477595164,2.2422140868397307e-07,69
-"k=4, no braking","Lankershim I2: North leg, upstream",124,114024.7264635345,0.08391391531572019,1
-"k=4, no braking",Peachtree I4: Box SE quadrant,12,112961.56669670723,0.08313150696090466,2
-"k=4, no braking","Peachtree I1: North leg, upstream",42,84349.9000214814,0.06207539879129344,3
-"k=4, no braking","Lankershim I2: North leg, stop-bar area",92,83645.42851912719,0.061556958942110426,4
-"k=4, no braking","Peachtree I1: North leg, stop-bar area",95,80148.10842102004,0.058983185413801334,5
-"k=4, no braking",Peachtree I4: Box NW quadrant,7,60806.28305385496,0.04474900703644039,6
-"k=4, no braking","Peachtree I2: South leg, upstream",25,60076.90245339039,0.04421223590057727,7
-"k=4, no braking","Lankershim I4: North leg, stop-bar area",64,56555.87173185735,0.041621013075892284,8
-"k=4, no braking","Peachtree I2: North leg, stop-bar area",132,50441.15459342813,0.03712102546752186,9
-"k=4, no braking","Lankershim I3: South leg, stop-bar area",150,46897.03845768128,0.03451281345502255,10
-"k=4, no braking",Lankershim I3: Box SE quadrant,39,38215.46053925546,0.02812380278296811,11
-"k=4, no braking",Lankershim I4: Box NE quadrant,108,37656.98700695179,0.027712806833674705,12
-"k=4, no braking","Peachtree I2: South leg, stop-bar area",66,36913.32778744215,0.027165527671469097,13
-"k=4, no braking",Peachtree I3: Box NE quadrant,37,34522.21331682999,0.02540584112434715,14
-"k=4, no braking","Lankershim I4: South leg, upstream",226,33597.16016289948,0.02472506920382613,15
-"k=4, no braking",Lankershim I4: Box NW quadrant,77,32682.23961028891,0.02405175414179063,16
-"k=4, no braking","Peachtree I3: South leg, stop-bar area",51,32427.330981797695,0.023864159909137074,17
-"k=4, no braking","Peachtree I4: South leg, stop-bar area",21,30375.084584381493,0.0223538556467116,18
-"k=4, no braking",Peachtree I2: Box NE quadrant,16,28343.168530998606,0.02085851304059053,19
-"k=4, no braking",Lankershim I4: Box SE quadrant,45,24953.788409113266,0.01836417549344781,20
-"k=4, no braking","Lankershim I4: South leg, stop-bar area",148,22991.303572749577,0.016919929219200686,21
-"k=4, no braking","Peachtree I3: North leg, stop-bar area",31,19331.191765661613,0.014226352819135655,22
-"k=4, no braking",Peachtree I4: Box SW quadrant,10,18289.294170824855,0.0134595918783081,23
-"k=4, no braking",Peachtree I2: Box SE quadrant,14,17351.241366906408,0.01276925315975954,24
-"k=4, no braking","Lankershim I3: South leg, upstream",62,16995.513295870915,0.012507463141452914,25
-"k=4, no braking","Lankershim I3: North leg, upstream",136,15636.78072705783,0.01150753467635324,26
-"k=4, no braking",Peachtree I3: Box SW quadrant,10,15271.751182544584,0.011238899449275398,27
-"k=4, no braking","Lankershim I2: East leg, stop-bar area",5,14789.605861560738,0.010884075518626917,28
-"k=4, no braking",Lankershim I3: Box NE quadrant,48,14268.925472180077,0.010500892577030315,29
-"k=4, no braking",Peachtree I5: Box SE quadrant,29,12808.805100890244,0.009426350054655953,30
-"k=4, no braking",Peachtree I3: Box SE quadrant,54,9569.704151163643,0.007042607061145234,31
-"k=4, no braking",Peachtree I2: Box NW quadrant,20,9529.330711121635,0.007012895142215326,32
-"k=4, no braking",Lankershim I4: Box SW quadrant,16,7822.45486188697,0.005756758513701411,33
-"k=4, no braking","Lankershim I3: North leg, stop-bar area",35,7413.806332771048,0.005456022882670596,34
-"k=4, no braking","Peachtree I5: South leg, stop-bar area",62,7366.963651060047,0.005421550071832368,35
-"k=4, no braking",Peachtree I1: Box NW quadrant,23,6658.650530110609,0.004900283070438834,36
-"k=4, no braking",Lankershim I3: Box SW quadrant,50,6475.019015187252,0.004765143615423312,37
-"k=4, no braking",Peachtree I5: Box NE quadrant,7,6445.87000850753,0.004743692064045622,38
-"k=4, no braking","Peachtree I2: North leg, upstream",45,5135.716324984348,0.003779514129491204,39
-"k=4, no braking",Peachtree I5: Box SW quadrant,5,5111.253018409618,0.003761510912996658,40
-"k=4, no braking",Lankershim I2: Box SW quadrant,10,4822.9143648281115,0.0035493146104111383,41
-"k=4, no braking","Lankershim I2: South leg, stop-bar area",87,4567.329231638796,0.0033612225194446744,42
-"k=4, no braking",Peachtree I1: Box SE quadrant,16,4474.268420249675,0.0032927365226936424,43
-"k=4, no braking",Peachtree I5: Box NW quadrant,5,3972.0823822535185,0.0029231640801881727,44
-"k=4, no braking",Peachtree I3: Box NW quadrant,23,3274.961060214973,0.00241013342976137,45
-"k=4, no braking","Lankershim I1: North leg, stop-bar area",54,3099.073905673673,0.002280693261395592,46
-"k=4, no braking","Peachtree I4: North leg, stop-bar area",7,2134.5485047296324,0.001570872634546176,47
-"k=4, no braking","Lankershim I1: North leg, upstream",20,1794.8788951340534,0.0013209004772874388,48
-"k=4, no braking",Lankershim I3: Box NW quadrant,32,1777.296996609006,0.001307961477215448,49
-"k=4, no braking",Lankershim I2: Box SE quadrant,22,1552.9034217980115,0.0011428241072950443,50
-"k=4, no braking","Peachtree I1: South leg, stop-bar area",17,1503.402722336715,0.0011063951884851182,51
-"k=4, no braking",Peachtree I1: Box NE quadrant,9,1304.067731632508,0.0009596991160787349,52
-"k=4, no braking","Peachtree I5: South leg, upstream",11,871.3959275552577,0.0006412840998546055,53
-"k=4, no braking","Peachtree I3: South leg, upstream",27,833.0587906544921,0.0006130707521087828,54
-"k=4, no braking","Lankershim I2: South leg, upstream",23,822.4191692789094,0.000605240763694932,55
-"k=4, no braking",Peachtree I1: Box SW quadrant,3,729.2822067251931,0.000536698725218783,56
-"k=4, no braking",Lankershim I1: Box NE quadrant,37,589.4349614657515,0.00043378131195412177,57
-"k=4, no braking",Lankershim I2: Box NE quadrant,17,556.5661861940922,0.0004095922811165032,58
-"k=4, no braking",Lankershim I2: Box NW quadrant,27,528.6437356422512,0.00038904338594538524,59
-"k=4, no braking","Peachtree I3: North leg, upstream",6,217.17682219266555,0.00015982636425653434,60
-"k=4, no braking","Peachtree I5: North leg, stop-bar area",2,194.51064090520487,0.00014314570142069755,61
-"k=4, no braking",Lankershim I1: Box NW quadrant,23,115.49100779598842,8.499299185794639e-05,62
-"k=4, no braking","Peachtree I4: South leg, upstream",7,93.1392839110731,6.854374682652792e-05,63
-"k=4, no braking",Lankershim I1: Box SE quadrant,3,89.57682228825206,6.592203386825558e-05,64
-"k=4, no braking",Lankershim I1: Box SW quadrant,1,40.78509803829023,3.001486931014861e-05,65
-"k=4, no braking",Peachtree I4: Box NE quadrant,4,11.39870866097362,8.388621511768342e-06,66
-"k=4, no braking","Peachtree I1: South leg, upstream",1,1.5068759844569,1.1089512570893757e-06,67
-"k=4, no braking",Peachtree I2: Box SW quadrant,3,0.7361532513616924,5.417553149220885e-07,68
-"k=4, no braking","Lankershim I2: West leg, stop-bar area",1,7.4292426916102e-05,5.467382921397161e-11,69
-"k=2, 4 m/s2",Lankershim I4: Box NE quadrant,108,1737.3694637725987,0.07443828749224805,1
-"k=2, 4 m/s2","Lankershim I4: South leg, upstream",226,1631.6029694724816,0.06990667986708386,2
-"k=2, 4 m/s2","Lankershim I3: South leg, stop-bar area",150,1547.391249670641,0.06629859515077131,3
-"k=2, 4 m/s2",Lankershim I4: Box NW quadrant,77,1456.7519015633848,0.06241511613654536,4
-"k=2, 4 m/s2",Lankershim I3: Box SE quadrant,39,1118.5719548119623,0.047925661460777876,5
-"k=2, 4 m/s2","Lankershim I3: North leg, upstream",136,971.114451141301,0.041607785913862765,6
-"k=2, 4 m/s2","Lankershim I4: South leg, stop-bar area",148,912.4908492515442,0.03909603431335692,7
-"k=2, 4 m/s2","Lankershim I2: North leg, upstream",124,864.8185997565328,0.03705349777331312,8
-"k=2, 4 m/s2","Peachtree I2: North leg, stop-bar area",132,750.500425155168,0.03215548999545844,9
-"k=2, 4 m/s2","Peachtree I1: North leg, stop-bar area",95,718.4954806738671,0.030784225386433203,10
-"k=2, 4 m/s2","Lankershim I4: North leg, stop-bar area",64,712.6398641267286,0.030533339160406323,11
-"k=2, 4 m/s2","Lankershim I2: North leg, stop-bar area",92,646.1418698519524,0.027684206078065262,12
-"k=2, 4 m/s2",Peachtree I4: Box SE quadrant,12,587.5845085637546,0.025175292582548206,13
-"k=2, 4 m/s2","Peachtree I2: South leg, stop-bar area",66,576.6459021197387,0.02470662362742791,14
-"k=2, 4 m/s2",Peachtree I3: Box NE quadrant,37,556.7322349770467,0.02385341461765642,15
-"k=2, 4 m/s2","Lankershim I3: South leg, upstream",62,539.5167494181992,0.023115810273808077,16
-"k=2, 4 m/s2",Lankershim I3: Box NE quadrant,48,497.8659254134805,0.02133126411008082,17
-"k=2, 4 m/s2","Peachtree I1: North leg, upstream",42,489.629383251624,0.020978366176641287,18
-"k=2, 4 m/s2","Peachtree I2: South leg, upstream",25,431.5348263572324,0.018489281719930986,19
-"k=2, 4 m/s2",Lankershim I4: Box SE quadrant,45,413.0037825835153,0.017695311759756797,20
-"k=2, 4 m/s2",Lankershim I3: Box SW quadrant,50,377.30546465740287,0.016165803092669136,21
-"k=2, 4 m/s2","Peachtree I3: South leg, stop-bar area",51,374.1339767139343,0.016029919427025863,22
-"k=2, 4 m/s2","Peachtree I4: South leg, stop-bar area",21,316.7488829354835,0.013571232200433138,23
-"k=2, 4 m/s2",Peachtree I4: Box NW quadrant,7,310.5936817602693,0.013307510151549937,24
-"k=2, 4 m/s2",Peachtree I5: Box SE quadrant,29,308.0820322060067,0.01319989752481826,25
-"k=2, 4 m/s2",Peachtree I3: Box SE quadrant,54,293.04063732453506,0.012555442963011846,26
-"k=2, 4 m/s2",Peachtree I3: Box SW quadrant,10,288.3829306028102,0.012355881661149508,27
-"k=2, 4 m/s2","Lankershim I3: North leg, stop-bar area",35,254.69846768800127,0.010912657415093169,28
-"k=2, 4 m/s2",Peachtree I2: Box NW quadrant,20,237.74087661538735,0.010186102663348991,29
-"k=2, 4 m/s2","Peachtree I5: South leg, stop-bar area",62,237.6849266835863,0.010183705466209626,30
-"k=2, 4 m/s2",Peachtree I4: Box SW quadrant,10,220.08075071650188,0.009429447526820935,31
-"k=2, 4 m/s2",Lankershim I3: Box NW quadrant,32,206.65856202215858,0.008854368499798562,32
-"k=2, 4 m/s2","Peachtree I3: North leg, stop-bar area",31,203.302890377331,0.00871059341002298,33
-"k=2, 4 m/s2",Peachtree I2: Box NE quadrant,16,191.22292792521162,0.008193022601592954,34
-"k=2, 4 m/s2",Peachtree I2: Box SE quadrant,14,180.5669341631267,0.007736462299528441,35
-"k=2, 4 m/s2",Peachtree I5: Box NE quadrant,7,169.22129388981728,0.007250353817677756,36
-"k=2, 4 m/s2",Lankershim I4: Box SW quadrant,16,163.0766994079141,0.006987086216799135,37
-"k=2, 4 m/s2",Peachtree I3: Box NW quadrant,23,147.27065748064655,0.006309870047394613,38
-"k=2, 4 m/s2","Peachtree I2: North leg, upstream",45,145.7183908002443,0.006243362562469952,39
-"k=2, 4 m/s2","Lankershim I2: East leg, stop-bar area",5,142.66435267150695,0.0061125110809747115,40
-"k=2, 4 m/s2",Lankershim I2: Box NW quadrant,27,125.34893126429222,0.005370624945851306,41
-"k=2, 4 m/s2",Peachtree I5: Box SW quadrant,5,125.17815586617809,0.005363308005818402,42
-"k=2, 4 m/s2",Peachtree I1: Box SE quadrant,16,123.60586213819968,0.005295942454054086,43
-"k=2, 4 m/s2",Peachtree I1: Box NW quadrant,23,115.77878840420458,0.004960588358691436,44
-"k=2, 4 m/s2",Lankershim I2: Box SW quadrant,10,113.03773104014392,0.004843146662867204,45
-"k=2, 4 m/s2","Lankershim I2: South leg, stop-bar area",87,105.27904672000044,0.004510722739212914,46
-"k=2, 4 m/s2",Peachtree I5: Box NW quadrant,5,102.19424689359204,0.004378553260514006,47
-"k=2, 4 m/s2","Lankershim I1: North leg, stop-bar area",54,100.82215448357725,0.004319765414052822,48
-"k=2, 4 m/s2",Lankershim I2: Box SE quadrant,22,91.76554566698819,0.00393173139777042,49
-"k=2, 4 m/s2","Lankershim I1: North leg, upstream",20,63.32606293972969,0.0027132304194088137,50
-"k=2, 4 m/s2",Peachtree I1: Box NE quadrant,9,52.04632473644012,0.00222994553802813,51
-"k=2, 4 m/s2","Peachtree I4: North leg, stop-bar area",7,42.31763699369034,0.0018131160321471027,52
-"k=2, 4 m/s2","Lankershim I2: South leg, upstream",23,40.0613205766304,0.0017164432554989627,53
-"k=2, 4 m/s2","Peachtree I1: South leg, stop-bar area",17,35.643092202872786,0.001527142498952902,54
-"k=2, 4 m/s2",Lankershim I1: Box NE quadrant,37,27.142750749543637,0.001162941979674057,55
-"k=2, 4 m/s2","Peachtree I3: South leg, upstream",27,21.756940355882158,0.0009321847856391414,56
-"k=2, 4 m/s2",Lankershim I2: Box NE quadrant,17,21.735537744992193,0.0009312677822407667,57
-"k=2, 4 m/s2","Peachtree I5: North leg, stop-bar area",2,19.01010819708656,0.0008144956664316555,58
-"k=2, 4 m/s2","Peachtree I3: North leg, upstream",6,18.545281394355314,0.0007945799767080218,59
-"k=2, 4 m/s2","Peachtree I5: South leg, upstream",11,15.862395775918491,0.0006796306725223938,60
-"k=2, 4 m/s2","Peachtree I4: South leg, upstream",7,11.187091133266666,0.0004793153807203556,61
-"k=2, 4 m/s2",Lankershim I1: Box SE quadrant,3,9.601174266447458,0.00041136614013985857,62
-"k=2, 4 m/s2",Lankershim I1: Box SW quadrant,1,8.947545564856382,0.0003833611577703804,63
-"k=2, 4 m/s2",Peachtree I1: Box SW quadrant,3,8.68831405833268,0.0003722542804987158,64
-"k=2, 4 m/s2",Peachtree I4: Box NE quadrant,4,5.862719565928804,0.0002511905576994515,65
-"k=2, 4 m/s2",Lankershim I1: Box NW quadrant,23,5.088633862798141,0.000218024547063949,66
-"k=2, 4 m/s2",Peachtree I2: Box SW quadrant,3,1.2979658738661906,5.561186546019821e-05,67
+TTC only,"Lankershim I4: South leg, upstream",226,343.0,0.08626760563380281,1
+TTC only,"Lankershim I3: South leg, stop-bar area",147,249.0,0.06262575452716297,2
+TTC only,"Lankershim I4: South leg, stop-bar area",143,220.0,0.05533199195171026,3
+TTC only,"Peachtree I2: North leg, stop-bar area",130,216.0,0.05432595573440644,4
+TTC only,"Lankershim I3: North leg, upstream",136,198.0,0.049798792756539235,5
+TTC only,Lankershim I4: Box NE quadrant,108,189.0,0.04753521126760563,6
+TTC only,"Lankershim I2: North leg, upstream",117,165.0,0.0414989939637827,7
+TTC only,Lankershim I4: Box NW quadrant,77,142.0,0.03571428571428571,8
+TTC only,"Peachtree I1: North leg, stop-bar area",73,115.0,0.028923541247484908,9
+TTC only,"Lankershim I2: South leg, stop-bar area",87,102.0,0.025653923541247486,10
+TTC only,"Lankershim I2: North leg, stop-bar area",75,94.0,0.023641851106639838,11
+TTC only,"Peachtree I2: South leg, stop-bar area",60,93.0,0.023390342052313884,12
+TTC only,"Peachtree I5: South leg, stop-bar area",57,90.0,0.022635814889336015,13
+TTC only,"Lankershim I3: South leg, upstream",62,88.0,0.022132796780684104,14
+TTC only,"Peachtree I3: South leg, stop-bar area",49,87.0,0.02188128772635815,15
+TTC only,Peachtree I3: Box SE quadrant,52,85.0,0.02137826961770624,16
+TTC only,"Lankershim I4: North leg, stop-bar area",61,81.0,0.020372233400402416,17
+TTC only,Lankershim I3: Box SW quadrant,50,79.0,0.0198692152917505,18
+TTC only,"Lankershim I1: North leg, stop-bar area",54,71.0,0.017857142857142856,19
+TTC only,"Peachtree I2: North leg, upstream",43,68.0,0.01710261569416499,20
+TTC only,Lankershim I3: Box SE quadrant,39,68.0,0.01710261569416499,20
+TTC only,Lankershim I3: Box NE quadrant,47,65.0,0.016348088531187122,22
+TTC only,Lankershim I3: Box NW quadrant,32,62.0,0.015593561368209255,23
+TTC only,Lankershim I4: Box SE quadrant,44,58.0,0.014587525150905433,24
+TTC only,"Peachtree I1: North leg, upstream",35,55.0,0.013832997987927566,25
+TTC only,"Lankershim I3: North leg, stop-bar area",35,53.0,0.013329979879275655,26
+TTC only,Lankershim I1: Box NE quadrant,37,50.0,0.012575452716297788,27
+TTC only,Peachtree I5: Box SE quadrant,27,48.0,0.012072434607645875,28
+TTC only,Lankershim I2: Box NW quadrant,26,47.0,0.011820925553319919,29
+TTC only,"Peachtree I3: North leg, stop-bar area",27,45.0,0.011317907444668008,30
+TTC only,"Peachtree I3: South leg, upstream",27,41.0,0.010311871227364185,31
+TTC only,Lankershim I1: Box NW quadrant,23,37.0,0.009305835010060362,32
+TTC only,Peachtree I3: Box NW quadrant,23,36.0,0.009054325955734407,33
+TTC only,"Lankershim I2: South leg, upstream",22,33.0,0.00829979879275654,34
+TTC only,Peachtree I3: Box NE quadrant,17,33.0,0.00829979879275654,34
+TTC only,Lankershim I2: Box SE quadrant,22,31.0,0.007796780684104628,36
+TTC only,Peachtree I1: Box NW quadrant,19,30.0,0.007545271629778672,37
+TTC only,"Peachtree I2: South leg, upstream",21,29.0,0.007293762575452716,38
+TTC only,Peachtree I2: Box NW quadrant,19,27.0,0.006790744466800805,39
+TTC only,"Peachtree I4: South leg, stop-bar area",16,27.0,0.006790744466800805,39
+TTC only,"Lankershim I1: North leg, upstream",20,23.0,0.005784708249496982,41
+TTC only,Lankershim I2: Box NE quadrant,17,23.0,0.005784708249496982,41
+TTC only,"Peachtree I1: South leg, stop-bar area",16,23.0,0.005784708249496982,41
+TTC only,Lankershim I4: Box SW quadrant,16,22.0,0.005533199195171026,44
+TTC only,Peachtree I1: Box NE quadrant,9,20.0,0.005030181086519115,45
+TTC only,Peachtree I1: Box SE quadrant,13,19.0,0.004778672032193159,46
+TTC only,Peachtree I4: Box SE quadrant,10,16.0,0.004024144869215292,47
+TTC only,"Peachtree I5: South leg, upstream",11,15.0,0.003772635814889336,48
+TTC only,Peachtree I2: Box SE quadrant,12,14.0,0.0035211267605633804,49
+TTC only,Peachtree I3: Box SW quadrant,10,14.0,0.0035211267605633804,49
+TTC only,Peachtree I2: Box NE quadrant,9,14.0,0.0035211267605633804,49
+TTC only,Peachtree I4: Box SW quadrant,7,14.0,0.0035211267605633804,49
+TTC only,Peachtree I5: Box NE quadrant,5,12.0,0.0030181086519114686,53
+TTC only,Peachtree I5: Box NW quadrant,5,11.0,0.002766599597585513,54
+TTC only,Peachtree I5: Box SW quadrant,4,11.0,0.002766599597585513,54
+TTC only,Lankershim I2: Box SW quadrant,10,10.0,0.0025150905432595573,56
+TTC only,"Peachtree I4: South leg, upstream",7,10.0,0.0025150905432595573,56
+TTC only,Peachtree I4: Box NW quadrant,6,9.0,0.0022635814889336017,58
+TTC only,"Peachtree I4: North leg, stop-bar area",6,8.0,0.002012072434607646,59
+TTC only,"Peachtree I3: North leg, upstream",6,7.0,0.0017605633802816902,60
+TTC only,"Lankershim I2: East leg, stop-bar area",4,7.0,0.0017605633802816902,60
+TTC only,Lankershim I1: Box SE quadrant,3,6.0,0.0015090543259557343,62
+TTC only,Peachtree I4: Box NE quadrant,4,5.0,0.0012575452716297787,63
+TTC only,Peachtree I2: Box SW quadrant,3,4.0,0.001006036217303823,64
+TTC only,Peachtree I1: Box SW quadrant,2,3.0,0.0007545271629778672,65
+TTC only,"Peachtree I5: North leg, stop-bar area",2,2.0,0.0005030181086519115,66
+TTC only,Lankershim I1: Box SW quadrant,1,2.0,0.0005030181086519115,66
+TTC only,"Lankershim I2: West leg, stop-bar area",1,1.0,0.00025150905432595576,68
+TTC only,"Peachtree I1: South leg, upstream",1,1.0,0.00025150905432595576,68
+"k=1, no braking","Lankershim I4: South leg, upstream",226,764.2084478799964,0.08739246948399712,1
+"k=1, no braking",Lankershim I4: Box NE quadrant,108,616.7597958428724,0.0705307063624851,2
+"k=1, no braking","Lankershim I3: South leg, stop-bar area",147,615.9179996356085,0.07043444120137736,3
+"k=1, no braking","Lankershim I4: South leg, stop-bar area",143,501.607070513108,0.05736220362962757,4
+"k=1, no braking",Lankershim I4: Box NW quadrant,77,432.19200480140137,0.049424115495730656,5
+"k=1, no braking","Lankershim I3: North leg, upstream",136,429.1850882951246,0.04908025400120687,6
+"k=1, no braking","Peachtree I2: North leg, stop-bar area",130,406.6397954725915,0.04650204537178539,7
+"k=1, no braking","Lankershim I2: North leg, upstream",117,358.7099286677365,0.04102093686829356,8
+"k=1, no braking",Lankershim I3: Box SE quadrant,39,283.92475727520656,0.032468740374119946,9
+"k=1, no braking","Peachtree I1: North leg, stop-bar area",73,241.89003612879296,0.027661782147935653,10
+"k=1, no braking","Peachtree I2: South leg, stop-bar area",60,194.6170717476602,0.022255794935209936,11
+"k=1, no braking","Lankershim I3: South leg, upstream",62,190.91019235291543,0.021831887890888753,12
+"k=1, no braking",Peachtree I3: Box SE quadrant,52,184.81701039975556,0.0211350908070837,13
+"k=1, no braking","Lankershim I4: North leg, stop-bar area",61,184.69739726369679,0.0211214122258381,14
+"k=1, no braking","Lankershim I2: South leg, stop-bar area",87,172.987933374269,0.019782354841076665,15
+"k=1, no braking","Lankershim I2: North leg, stop-bar area",75,172.71039521737504,0.019750616452192997,16
+"k=1, no braking",Lankershim I3: Box SW quadrant,50,161.74932836170845,0.018497143393431,17
+"k=1, no braking","Peachtree I3: South leg, stop-bar area",49,159.98633590055624,0.018295533132134917,18
+"k=1, no braking",Lankershim I3: Box NE quadrant,47,154.9669984269675,0.017721537518493955,19
+"k=1, no braking",Lankershim I4: Box SE quadrant,44,143.21243344354554,0.01637732251477199,20
+"k=1, no braking","Peachtree I5: South leg, stop-bar area",57,132.26890395237655,0.015125854973740058,21
+"k=1, no braking","Lankershim I1: North leg, stop-bar area",54,123.90825805086281,0.014169757859344798,22
+"k=1, no braking",Peachtree I5: Box SE quadrant,27,120.85982088106594,0.013821148192604776,23
+"k=1, no braking","Peachtree I1: North leg, upstream",35,113.24494773120685,0.012950335299578408,24
+"k=1, no braking",Lankershim I3: Box NW quadrant,32,111.06304707802154,0.012700820017747144,25
+"k=1, no braking","Peachtree I2: North leg, upstream",43,109.26321190376454,0.012494996539900457,26
+"k=1, no braking","Lankershim I3: North leg, stop-bar area",35,108.07554155837467,0.012359178302475226,27
+"k=1, no braking","Peachtree I3: North leg, stop-bar area",27,86.17795758300754,0.009855039615380992,28
+"k=1, no braking",Peachtree I2: Box NW quadrant,19,78.51667934118512,0.008978919982296258,29
+"k=1, no braking",Peachtree I3: Box NW quadrant,23,76.72795653052148,0.008774367279326402,30
+"k=1, no braking",Peachtree I1: Box NW quadrant,19,72.80720245044657,0.00832600220007644,31
+"k=1, no braking",Lankershim I2: Box NW quadrant,26,70.75639766515562,0.00809147862851247,32
+"k=1, no braking",Peachtree I3: Box NE quadrant,17,66.32521914171824,0.007584743018664234,33
+"k=1, no braking",Lankershim I1: Box NE quadrant,37,62.30679914239322,0.00712520917271015,34
+"k=1, no braking",Peachtree I3: Box SW quadrant,10,58.08008769767537,0.006641855773549389,35
+"k=1, no braking",Lankershim I2: Box SE quadrant,22,57.562586456166706,0.006582675962619612,36
+"k=1, no braking",Peachtree I2: Box SE quadrant,12,57.020832944474456,0.006520722738509417,37
+"k=1, no braking","Peachtree I4: South leg, stop-bar area",16,57.00338657887201,0.0065187276271261975,38
+"k=1, no braking","Peachtree I3: South leg, upstream",27,53.71826828409028,0.006143051852899326,39
+"k=1, no braking",Peachtree I4: Box SE quadrant,10,51.25847185863386,0.005861757286416987,40
+"k=1, no braking",Lankershim I4: Box SW quadrant,16,50.137761276827284,0.0057335963565128155,41
+"k=1, no braking","Peachtree I2: South leg, upstream",21,49.9311157329054,0.0057099650234108375,42
+"k=1, no braking",Peachtree I4: Box SW quadrant,7,46.31788053913414,0.005296766834767227,43
+"k=1, no braking","Lankershim I1: North leg, upstream",20,46.15799751599772,0.005278483116157181,44
+"k=1, no braking","Lankershim I2: South leg, upstream",22,42.867802904513624,0.004902226830351651,45
+"k=1, no braking",Peachtree I5: Box SW quadrant,4,40.725609093737305,0.004657252297871117,46
+"k=1, no braking","Peachtree I1: South leg, stop-bar area",16,39.583096207154306,0.004526598125108743,47
+"k=1, no braking",Lankershim I2: Box SW quadrant,10,34.319547535233156,0.003924675288526027,48
+"k=1, no braking",Peachtree I5: Box NW quadrant,5,33.846705722429014,0.0038706025891062836,49
+"k=1, no braking",Peachtree I1: Box SE quadrant,13,33.80538941764672,0.003865877786711211,50
+"k=1, no braking",Lankershim I1: Box NW quadrant,23,32.82452019444472,0.0037537086738281076,51
+"k=1, no braking",Peachtree I2: Box NE quadrant,9,30.88421394952715,0.003531821367074342,52
+"k=1, no braking",Lankershim I2: Box NE quadrant,17,29.673997877049963,0.0033934248713585373,53
+"k=1, no braking",Peachtree I1: Box NE quadrant,9,28.670306848554826,0.00327864592875138,54
+"k=1, no braking","Peachtree I5: South leg, upstream",11,28.156348279714937,0.0032198712467022854,55
+"k=1, no braking","Lankershim I2: East leg, stop-bar area",4,24.736624822260467,0.002828802450317783,56
+"k=1, no braking",Peachtree I5: Box NE quadrant,5,21.6555875447914,0.0024764647380126777,57
+"k=1, no braking","Peachtree I4: North leg, stop-bar area",6,19.884493580662642,0.002273928014370336,58
+"k=1, no braking","Peachtree I4: South leg, upstream",7,15.996620948145976,0.0018293231538281053,59
+"k=1, no braking","Peachtree I3: North leg, upstream",6,12.56454123226456,0.001436841334674084,60
+"k=1, no braking",Peachtree I4: Box NW quadrant,6,11.608413862891007,0.0013275016222139648,61
+"k=1, no braking",Lankershim I1: Box SE quadrant,3,9.998639546110788,0.001143412904998647,62
+"k=1, no braking","Peachtree I5: North leg, stop-bar area",2,6.112137052245417,0.0006989647291942054,63
+"k=1, no braking",Peachtree I4: Box NE quadrant,4,5.093714756241753,0.0005825011652644613,64
+"k=1, no braking",Lankershim I1: Box SW quadrant,1,4.250087530147747,0.0004860266146142873,65
+"k=1, no braking",Peachtree I2: Box SW quadrant,3,2.5795539248729957,0.0002949896566665383,66
+"k=1, no braking",Peachtree I1: Box SW quadrant,2,2.3381018013599615,0.0002673779528251374,67
+"k=1, no braking","Peachtree I1: South leg, upstream",1,1.1079479999999997,0.00012670144127359902,68
+"k=1, no braking","Lankershim I2: West leg, stop-bar area",1,0.09284021476491297,1.0616914348746461e-05,69
+"k=2, no braking",Lankershim I4: Box NE quadrant,108,2269.9290505356653,0.08254632097777595,1
+"k=2, no braking","Lankershim I4: South leg, upstream",226,2221.4079288357184,0.08078184288314107,2
+"k=2, no braking","Lankershim I3: South leg, stop-bar area",147,2157.279757960925,0.07844981203156041,3
+"k=2, no braking",Lankershim I4: Box NW quadrant,77,1594.5080516876178,0.05798453189767934,4
+"k=2, no braking","Lankershim I4: South leg, stop-bar area",143,1493.925740600453,0.05432684059947409,5
+"k=2, no braking",Lankershim I3: Box SE quadrant,39,1354.8930980792015,0.04927089705214634,6
+"k=2, no braking","Lankershim I2: North leg, upstream",117,1214.41026902492,0.04416221724726688,7
+"k=2, no braking","Lankershim I3: North leg, upstream",136,1212.5897904529688,0.04409601526245243,8
+"k=2, no braking","Peachtree I2: North leg, stop-bar area",130,989.8153721666812,0.03599478908837546,9
+"k=2, no braking","Lankershim I3: South leg, upstream",62,671.5712237743717,0.024421791414156832,10
+"k=2, no braking","Peachtree I1: North leg, stop-bar area",73,641.8610099344766,0.0233413748930468,11
+"k=2, no braking","Peachtree I2: South leg, stop-bar area",60,627.0889951161768,0.022804188289618783,12
+"k=2, no braking","Lankershim I4: North leg, stop-bar area",61,559.0894716880341,0.020331375103712968,13
+"k=2, no braking",Lankershim I4: Box SE quadrant,44,516.330297704776,0.018776431128907384,14
+"k=2, no braking",Peachtree I3: Box SE quadrant,52,513.6112066536105,0.01867755096231172,15
+"k=2, no braking","Lankershim I2: North leg, stop-bar area",75,499.7039639314063,0.018171811929899234,16
+"k=2, no braking",Lankershim I3: Box NE quadrant,47,491.57208222777837,0.017876094794113614,17
+"k=2, no braking",Lankershim I3: Box SW quadrant,50,444.6019007427416,0.016168016880254026,18
+"k=2, no braking","Lankershim I2: South leg, stop-bar area",87,405.853870008385,0.014758938750036638,19
+"k=2, no braking",Peachtree I4: Box SE quadrant,10,399.89879094352364,0.01454238137886238,20
+"k=2, no braking",Peachtree I5: Box SE quadrant,27,397.10638844659775,0.014440835230203685,21
+"k=2, no braking","Peachtree I3: South leg, stop-bar area",49,368.48360246916684,0.013399963191487922,22
+"k=2, no braking","Peachtree I1: North leg, upstream",35,352.7953279470149,0.012829456662225514,23
+"k=2, no braking",Peachtree I2: Box NW quadrant,19,336.28529071963203,0.01222906660509797,24
+"k=2, no braking","Lankershim I3: North leg, stop-bar area",35,333.942059245027,0.012143854630132352,25
+"k=2, no braking",Peachtree I3: Box SW quadrant,10,320.78212393543754,0.011665291547354153,26
+"k=2, no braking",Peachtree I2: Box SE quadrant,12,305.95530219859813,0.011126111881857298,27
+"k=2, no braking","Lankershim I1: North leg, stop-bar area",54,297.82886131537884,0.010830592602347288,28
+"k=2, no braking","Peachtree I5: South leg, stop-bar area",57,277.4805025366007,0.01009062138838904,29
+"k=2, no braking",Peachtree I1: Box NW quadrant,19,256.31886496322005,0.009321075165287742,30
+"k=2, no braking","Peachtree I2: North leg, upstream",43,250.78239821310072,0.009119740695679413,31
+"k=2, no braking","Peachtree I3: North leg, stop-bar area",27,247.2431735727667,0.008991036244276175,32
+"k=2, no braking",Lankershim I3: Box NW quadrant,32,245.95882911759315,0.008944330859533967,33
+"k=2, no braking",Peachtree I3: Box NW quadrant,23,217.9148191389135,0.007924506099523183,34
+"k=2, no braking",Peachtree I3: Box NE quadrant,17,215.57561296879618,0.007839440505377793,35
+"k=2, no braking",Peachtree I4: Box SW quadrant,7,214.67331289231595,0.007806628223551701,36
+"k=2, no braking",Lankershim I4: Box SW quadrant,16,199.2171892586622,0.007244563897252739,37
+"k=2, no braking",Peachtree I5: Box SW quadrant,4,178.249942645684,0.006482086731489936,38
+"k=2, no braking","Peachtree I4: South leg, stop-bar area",16,160.07838475340048,0.005821275218421412,39
+"k=2, no braking",Lankershim I2: Box SW quadrant,10,157.53348769728746,0.005728729643395739,40
+"k=2, no braking",Peachtree I5: Box NW quadrant,5,144.15886179837838,0.005242359304134037,41
+"k=2, no braking","Lankershim I2: East leg, stop-bar area",4,140.23645530753657,0.0050997203854762346,42
+"k=2, no braking",Lankershim I2: Box SE quadrant,22,139.23816046974704,0.005063417239309096,43
+"k=2, no braking","Lankershim I1: North leg, upstream",20,127.87663530431072,0.004650253619555488,44
+"k=2, no braking",Lankershim I2: Box NW quadrant,26,127.04908387481721,0.004620159583837292,45
+"k=2, no braking","Peachtree I2: South leg, upstream",21,115.93579447945433,0.004216023096253217,46
+"k=2, no braking",Lankershim I1: Box NE quadrant,37,107.92505953590468,0.003924711481133754,47
+"k=2, no braking",Peachtree I2: Box NE quadrant,9,104.60681876643011,0.0038040431423704995,48
+"k=2, no braking","Peachtree I1: South leg, stop-bar area",16,101.6083138599092,0.003695002047712188,49
+"k=2, no braking","Peachtree I3: South leg, upstream",27,101.1278353015411,0.003677529370628896,50
+"k=2, no braking",Peachtree I1: Box NE quadrant,9,84.3859838537696,0.003068709353525778,51
+"k=2, no braking","Lankershim I2: South leg, upstream",22,83.43534810947712,0.0030341393376643586,52
+"k=2, no braking",Peachtree I1: Box SE quadrant,13,79.60681011594325,0.0028949139614283573,53
+"k=2, no braking","Peachtree I5: South leg, upstream",11,75.55520134869428,0.0027475765820072777,54
+"k=2, no braking","Peachtree I4: North leg, stop-bar area",6,62.433471261131906,0.002270402838036708,55
+"k=2, no braking",Peachtree I5: Box NE quadrant,5,59.39923565753164,0.0021600623910531876,56
+"k=2, no braking",Lankershim I2: Box NE quadrant,17,55.28630591691827,0.002010495064952139,57
+"k=2, no braking",Lankershim I1: Box NW quadrant,23,43.354596939054424,0.0015765966226780352,58
+"k=2, no braking","Peachtree I3: North leg, upstream",6,28.777045220960257,0.0010464816999636156,59
+"k=2, no braking","Peachtree I4: South leg, upstream",7,27.807251587184506,0.0010112150044882808,60
+"k=2, no braking",Lankershim I1: Box SE quadrant,3,19.993946083859484,0.0007270829414959636,61
+"k=2, no braking","Peachtree I5: North leg, stop-bar area",2,19.03587952256307,0.0006922427028249863,62
+"k=2, no braking",Peachtree I4: Box NW quadrant,6,15.434304378464546,0.0005612708657095576,63
+"k=2, no braking",Lankershim I1: Box SW quadrant,1,9.031622006958687,0.0003284363310652484,64
+"k=2, no braking",Peachtree I4: Box NE quadrant,4,6.224803633541469,0.0002263659468284631,65
+"k=2, no braking",Peachtree I1: Box SW quadrant,2,2.2610004094557685,8.222162956404979e-05,66
+"k=2, no braking",Peachtree I2: Box SW quadrant,3,1.6825014478142144,6.11844253564095e-05,67
+"k=2, no braking","Peachtree I1: South leg, upstream",1,1.2275487707039994,4.464000089275677e-05,68
+"k=2, no braking","Lankershim I2: West leg, stop-bar area",1,0.008619305477595164,3.13442376708282e-07,69
+"k=4, no braking","Lankershim I3: South leg, stop-bar area",147,45546.72384025103,0.08445634664189523,1
+"k=4, no braking",Peachtree I4: Box SE quadrant,10,40427.25866339949,0.07496342840009657,2
+"k=4, no braking",Lankershim I3: Box SE quadrant,39,38215.46053925546,0.07086213694980964,3
+"k=4, no braking",Lankershim I4: Box NE quadrant,108,37656.98700695179,0.06982657104610177,4
+"k=4, no braking","Lankershim I4: South leg, upstream",226,33597.16016289948,0.06229851821731979,5
+"k=4, no braking",Lankershim I4: Box NW quadrant,77,32682.23961028891,0.060601999986676244,6
+"k=4, no braking","Lankershim I2: North leg, upstream",117,28540.256907980256,0.052921607251562114,7
+"k=4, no braking","Lankershim I4: South leg, stop-bar area",143,21438.49725023599,0.03975296141162081,8
+"k=4, no braking","Lankershim I3: South leg, upstream",62,16995.513295870915,0.03151442828923132,9
+"k=4, no braking","Lankershim I3: North leg, upstream",136,15636.78072705783,0.028994958629288414,10
+"k=4, no braking",Peachtree I3: Box SW quadrant,10,15271.751182544584,0.02831809190548029,11
+"k=4, no braking",Peachtree I2: Box SE quadrant,12,13798.019954609406,0.025585382613808147,12
+"k=4, no braking","Peachtree I2: South leg, stop-bar area",60,12735.563213646692,0.023615291084909482,13
+"k=4, no braking",Lankershim I4: Box SE quadrant,44,12246.61717580703,0.02270864857411545,14
+"k=4, no braking","Peachtree I2: North leg, stop-bar area",130,9550.532729064902,0.017709355026493723,15
+"k=4, no braking",Peachtree I2: Box NW quadrant,19,9516.411934484722,0.01764608554382209,16
+"k=4, no braking","Lankershim I2: North leg, stop-bar area",75,9343.003492341033,0.017324537861233866,17
+"k=4, no braking",Peachtree I4: Box SW quadrant,7,8144.292414230067,0.01510179273709495,18
+"k=4, no braking","Lankershim I4: North leg, stop-bar area",61,7836.367854165661,0.014530814603177662,19
+"k=4, no braking",Lankershim I4: Box SW quadrant,16,7822.45486188697,0.014505016029764646,20
+"k=4, no braking",Lankershim I3: Box NE quadrant,47,7627.215207995975,0.014142987183406886,21
+"k=4, no braking","Lankershim I3: North leg, stop-bar area",35,7413.806332771048,0.013747267526255052,22
+"k=4, no braking","Peachtree I1: North leg, upstream",35,7360.1045789035925,0.013647689476342723,23
+"k=4, no braking","Lankershim I2: East leg, stop-bar area",4,7065.850059413776,0.013102059415525613,24
+"k=4, no braking",Peachtree I3: Box SE quadrant,52,6845.601357159923,0.012693656808782244,25
+"k=4, no braking","Peachtree I1: North leg, stop-bar area",73,6826.566363932226,0.012658360615097642,26
+"k=4, no braking",Lankershim I3: Box SW quadrant,50,6475.019015187252,0.012006493647656036,27
+"k=4, no braking",Peachtree I5: Box SE quadrant,27,6409.397967400727,0.01188481389790496,28
+"k=4, no braking",Peachtree I5: Box SW quadrant,4,4926.066832889924,0.009134303698305285,29
+"k=4, no braking",Lankershim I2: Box SW quadrant,10,4822.9143648281115,0.008943030213297863,30
+"k=4, no braking",Peachtree I1: Box NW quadrant,19,4759.782441354187,0.008825965995204278,31
+"k=4, no braking",Peachtree I3: Box NE quadrant,17,4690.208929107876,0.00869695727246985,32
+"k=4, no braking","Lankershim I2: South leg, stop-bar area",87,4567.329231638796,0.008469103994567817,33
+"k=4, no braking",Peachtree I5: Box NW quadrant,5,3972.0823822535185,0.007365350090653618,34
+"k=4, no braking","Peachtree I3: North leg, stop-bar area",27,3577.6796843333195,0.0066340173368670515,35
+"k=4, no braking",Peachtree I3: Box NW quadrant,23,3274.961060214973,0.006072692462147901,36
+"k=4, no braking","Peachtree I2: North leg, upstream",43,3110.184550513329,0.00576715079310023,37
+"k=4, no braking","Lankershim I1: North leg, stop-bar area",54,3099.073905673673,0.005746548554500497,38
+"k=4, no braking","Peachtree I3: South leg, stop-bar area",49,3003.2394735785983,0.005568844752013214,39
+"k=4, no braking","Peachtree I5: South leg, stop-bar area",57,2341.715375374314,0.0043421943183648065,40
+"k=4, no braking",Peachtree I2: Box NE quadrant,9,2112.03214298395,0.003916297457799639,41
+"k=4, no braking","Peachtree I4: South leg, stop-bar area",16,2029.9201091413438,0.00376403881417018,42
+"k=4, no braking","Lankershim I1: North leg, upstream",20,1794.8788951340534,0.0033282067592685957,43
+"k=4, no braking",Lankershim I3: Box NW quadrant,32,1777.296996609006,0.003295605008994259,44
+"k=4, no braking",Lankershim I2: Box SE quadrant,22,1552.9034217980115,0.002879516650917812,45
+"k=4, no braking","Peachtree I1: South leg, stop-bar area",16,1347.7757757436707,0.002499152705494116,46
+"k=4, no braking",Peachtree I1: Box NE quadrant,9,1304.067731632508,0.002418105784590677,47
+"k=4, no braking","Peachtree I2: South leg, upstream",21,1059.2192526961874,0.001964088321461704,48
+"k=4, no braking","Peachtree I4: North leg, stop-bar area",6,887.4882159891418,0.0016456510170318114,49
+"k=4, no braking","Peachtree I5: South leg, upstream",11,871.3959275552577,0.001615811419896344,50
+"k=4, no braking","Peachtree I3: South leg, upstream",27,833.0587906544921,0.001544723660989577,51
+"k=4, no braking",Peachtree I5: Box NE quadrant,5,780.3631799999399,0.0014470112815974465,52
+"k=4, no braking",Peachtree I1: Box SE quadrant,13,750.0210330638456,0.0013907484669879475,53
+"k=4, no braking",Lankershim I1: Box NE quadrant,37,589.4349614657515,0.0010929770405222917,54
+"k=4, no braking",Lankershim I2: Box NE quadrant,17,556.5661861940922,0.0010320291513223093,55
+"k=4, no braking","Lankershim I2: South leg, upstream",22,555.9080786298566,0.001030808836096835,56
+"k=4, no braking",Lankershim I2: Box NW quadrant,26,523.3117168080453,0.0009703660775146105,57
+"k=4, no braking","Peachtree I3: North leg, upstream",6,217.17682219266555,0.0004027064831714561,58
+"k=4, no braking","Peachtree I5: North leg, stop-bar area",2,194.51064090520487,0.0003606770526777069,59
+"k=4, no braking",Lankershim I1: Box NW quadrant,23,115.49100779598842,0.0002141525836775984,60
+"k=4, no braking","Peachtree I4: South leg, upstream",7,93.1392839110731,0.00017270624503226906,61
+"k=4, no braking",Lankershim I1: Box SE quadrant,3,89.57682228825206,0.00016610044623166398,62
+"k=4, no braking",Lankershim I1: Box SW quadrant,1,40.78509803829023,7.562696254129826e-05,63
+"k=4, no braking",Peachtree I4: Box NW quadrant,6,29.258442655369254,5.4253324207703555e-05,64
+"k=4, no braking",Peachtree I4: Box NE quadrant,4,11.39870866097362,2.113638937715209e-05,65
+"k=4, no braking",Peachtree I1: Box SW quadrant,2,3.172047537494462,5.881862048537758e-06,66
+"k=4, no braking","Peachtree I1: South leg, upstream",1,1.5068759844569,2.794168927187929e-06,67
+"k=4, no braking",Peachtree I2: Box SW quadrant,3,0.7361532513616924,1.3650337266105915e-06,68
+"k=4, no braking","Lankershim I2: West leg, stop-bar area",1,7.4292426916102e-05,1.3775890846728784e-10,69
+"k=2, 4 m/s2",Lankershim I4: Box NE quadrant,108,1737.3694637725987,0.09315907344447116,1
+"k=2, 4 m/s2","Lankershim I4: South leg, upstream",226,1631.6029694724816,0.08748779349168934,2
+"k=2, 4 m/s2","Lankershim I3: South leg, stop-bar area",147,1522.0460464621942,0.08161326786551458,3
+"k=2, 4 m/s2",Lankershim I4: Box NW quadrant,77,1456.7519015633848,0.07811214610243615,4
+"k=2, 4 m/s2",Lankershim I3: Box SE quadrant,39,1118.5719548119623,0.05997867987444524,5
+"k=2, 4 m/s2","Lankershim I3: North leg, upstream",136,971.114451141301,0.05207189625654718,6
+"k=2, 4 m/s2","Lankershim I4: South leg, stop-bar area",143,909.6586163430868,0.04877658760347218,7
+"k=2, 4 m/s2","Lankershim I2: North leg, upstream",117,674.4366151838109,0.036163804808171114,8
+"k=2, 4 m/s2","Lankershim I3: South leg, upstream",62,539.5167494181992,0.028929298880638624,9
+"k=2, 4 m/s2","Peachtree I2: North leg, stop-bar area",130,519.0420587820906,0.027831430379726765,10
+"k=2, 4 m/s2","Lankershim I4: North leg, stop-bar area",61,488.7784345647564,0.0262086718070991,11
+"k=2, 4 m/s2","Peachtree I2: South leg, stop-bar area",60,449.57003947207465,0.024106287809772742,12
+"k=2, 4 m/s2",Lankershim I3: Box NE quadrant,47,426.3630926879035,0.022861913653918747,13
+"k=2, 4 m/s2",Lankershim I3: Box SW quadrant,50,377.30546465740287,0.020231406287465382,14
+"k=2, 4 m/s2",Peachtree I4: Box SE quadrant,10,309.3981879804912,0.016590166408860917,15
+"k=2, 4 m/s2","Peachtree I1: North leg, stop-bar area",73,295.9848510892327,0.015870933072115834,16
+"k=2, 4 m/s2",Peachtree I3: Box SW quadrant,10,288.3829306028102,0.015463312307689669,17
+"k=2, 4 m/s2","Lankershim I3: North leg, stop-bar area",35,254.69846768800127,0.013657125759547957,18
+"k=2, 4 m/s2",Peachtree I3: Box SE quadrant,52,254.26921287021668,0.013634108789392653,19
+"k=2, 4 m/s2",Lankershim I4: Box SE quadrant,44,243.3141728946198,0.0130466912049615,20
+"k=2, 4 m/s2",Peachtree I5: Box SE quadrant,27,242.00235396840756,0.012976350475346347,21
+"k=2, 4 m/s2",Peachtree I2: Box NW quadrant,19,237.74087661538735,0.012747846815077155,22
+"k=2, 4 m/s2","Peachtree I3: South leg, stop-bar area",49,236.8101681206689,0.012697941516968255,23
+"k=2, 4 m/s2","Lankershim I2: North leg, stop-bar area",75,211.96516357274388,0.011365733456638659,24
+"k=2, 4 m/s2",Lankershim I3: Box NW quadrant,32,206.65856202215858,0.011081189441160195,25
+"k=2, 4 m/s2",Peachtree I2: Box SE quadrant,12,175.56525106111454,0.009413942433628574,26
+"k=2, 4 m/s2",Peachtree I4: Box SW quadrant,7,171.66692846801217,0.009204911408084661,27
+"k=2, 4 m/s2",Peachtree I3: Box NE quadrant,17,168.94300439936936,0.009058852525584886,28
+"k=2, 4 m/s2","Peachtree I1: North leg, upstream",35,167.67183171453115,0.008990691278379412,29
+"k=2, 4 m/s2",Lankershim I4: Box SW quadrant,16,163.0766994079141,0.008744296785460414,30
+"k=2, 4 m/s2",Peachtree I3: Box NW quadrant,23,147.27065748064655,0.00789676478292866,31
+"k=2, 4 m/s2","Peachtree I2: North leg, upstream",43,138.34398464584126,0.007418109788943318,32
+"k=2, 4 m/s2","Peachtree I5: South leg, stop-bar area",57,135.7103294439414,0.007276891191807138,33
+"k=2, 4 m/s2","Peachtree I3: North leg, stop-bar area",27,125.54659562887925,0.006731904046187914,34
+"k=2, 4 m/s2",Lankershim I2: Box NW quadrant,26,121.70810831646902,0.006526081433952053,35
+"k=2, 4 m/s2",Peachtree I5: Box SW quadrant,4,119.77137153335266,0.0064222321330502374,36
+"k=2, 4 m/s2","Peachtree I4: South leg, stop-bar area",16,119.40088488007619,0.006402366356620719,37
+"k=2, 4 m/s2",Lankershim I2: Box SW quadrant,10,113.03773104014392,0.006061169202950527,38
+"k=2, 4 m/s2","Lankershim I2: South leg, stop-bar area",87,105.27904672000044,0.005645142642403519,39
+"k=2, 4 m/s2",Peachtree I5: Box NW quadrant,5,102.19424689359204,0.005479733327009055,40
+"k=2, 4 m/s2","Lankershim I1: North leg, stop-bar area",54,100.82215448357725,0.005406160687301431,41
+"k=2, 4 m/s2",Peachtree I1: Box NW quadrant,19,99.45216960478642,0.0053327010550226666,42
+"k=2, 4 m/s2",Lankershim I2: Box SE quadrant,22,91.76554566698819,0.004920538427042287,43
+"k=2, 4 m/s2","Lankershim I2: East leg, stop-bar area",4,75.43153956628719,0.004044696583550089,44
+"k=2, 4 m/s2",Peachtree I2: Box NE quadrant,9,68.27142984687367,0.003660766048836477,45
+"k=2, 4 m/s2","Lankershim I1: North leg, upstream",20,63.32606293972969,0.003395591709975883,46
+"k=2, 4 m/s2",Peachtree I5: Box NE quadrant,5,58.62914988908079,0.003143739656068156,47
+"k=2, 4 m/s2",Peachtree I1: Box NE quadrant,9,52.04632473644012,0.0027907635593573694,48
+"k=2, 4 m/s2","Peachtree I2: South leg, upstream",21,48.39188909230901,0.0025948099377077465,49
+"k=2, 4 m/s2","Lankershim I2: South leg, upstream",22,39.96306901635073,0.002142850187706519,50
+"k=2, 4 m/s2","Peachtree I1: South leg, stop-bar area",16,35.643092202872786,0.0019112097418273117,51
+"k=2, 4 m/s2","Peachtree I4: North leg, stop-bar area",6,33.9600452801493,0.0018209634843939474,52
+"k=2, 4 m/s2",Peachtree I1: Box SE quadrant,13,33.069379514050695,0.0017732053078813453,53
+"k=2, 4 m/s2",Lankershim I1: Box NE quadrant,37,27.142750749543637,0.0014554149611165686,54
+"k=2, 4 m/s2","Peachtree I3: South leg, upstream",27,21.756940355882158,0.001166623707164394,55
+"k=2, 4 m/s2",Lankershim I2: Box NE quadrant,17,21.735537744992193,0.0011654760828729712,56
+"k=2, 4 m/s2","Peachtree I5: North leg, stop-bar area",2,19.01010819708656,0.0010193364754288836,57
+"k=2, 4 m/s2","Peachtree I3: North leg, upstream",6,18.545281394355314,0.0009944121083569717,58
+"k=2, 4 m/s2","Peachtree I5: South leg, upstream",11,15.862395775918491,0.0008505537388030649,59
+"k=2, 4 m/s2","Peachtree I4: South leg, upstream",7,11.187091133266666,0.0005998603441843332,60
+"k=2, 4 m/s2",Lankershim I1: Box SE quadrant,3,9.601174266447458,0.000514822274301361,61
+"k=2, 4 m/s2",Lankershim I1: Box SW quadrant,1,8.947545564856382,0.0004797742056627451,62
+"k=2, 4 m/s2",Peachtree I4: Box NE quadrant,4,5.862719565928804,0.00031436348687787586,63
+"k=2, 4 m/s2",Lankershim I1: Box NW quadrant,23,5.088633862798141,0.000272856422103251,64
+"k=2, 4 m/s2",Peachtree I4: Box NW quadrant,6,2.167560551885496,0.0001162262471276342,65
+"k=2, 4 m/s2",Peachtree I1: Box SW quadrant,2,1.97570470997515,0.0001059387908093527,66
+"k=2, 4 m/s2",Peachtree I2: Box SW quadrant,3,1.2979658738661906,6.959791840093277e-05,67
 "k=2, 4 m/s2","Lankershim I2: West leg, stop-bar area",1,0.0,0.0,68
 "k=2, 4 m/s2","Peachtree I1: South leg, upstream",1,0.0,0.0,68
-"k=2, 8 m/s2",Lankershim I4: Box NW quadrant,77,1197.1916922934897,0.09059079322755283,1
-"k=2, 8 m/s2",Lankershim I4: Box NE quadrant,108,959.4806816783773,0.07260334046692414,2
-"k=2, 8 m/s2","Lankershim I3: South leg, stop-bar area",150,957.0740789722787,0.07242123425157662,3
-"k=2, 8 m/s2","Lankershim I4: South leg, upstream",226,940.3446009376089,0.07115532446018782,4
-"k=2, 8 m/s2",Lankershim I3: Box SE quadrant,39,751.3647069642984,0.05685532671604701,5
-"k=2, 8 m/s2","Lankershim I3: North leg, upstream",136,560.0423822278868,0.04237807860984978,6
-"k=2, 8 m/s2","Lankershim I4: South leg, stop-bar area",148,466.2295764685257,0.035279318617319325,7
-"k=2, 8 m/s2","Peachtree I2: North leg, stop-bar area",132,391.8604490150927,0.02965185035888117,8
-"k=2, 8 m/s2","Lankershim I4: North leg, stop-bar area",64,377.9718204230955,0.028600905978719653,9
-"k=2, 8 m/s2","Peachtree I2: South leg, stop-bar area",66,367.76896133124313,0.027828861615006122,10
-"k=2, 8 m/s2","Lankershim I3: South leg, upstream",62,344.2180355164246,0.026046776870732237,11
-"k=2, 8 m/s2","Lankershim I2: North leg, upstream",124,324.1945830041981,0.024531613962474975,12
-"k=2, 8 m/s2",Peachtree I4: Box SE quadrant,12,312.8996331203768,0.023676931729021935,13
-"k=2, 8 m/s2",Peachtree I3: Box NE quadrant,37,269.7783952901087,0.020413972952124323,14
-"k=2, 8 m/s2","Peachtree I2: South leg, upstream",25,260.9229918848446,0.019743889769959888,15
-"k=2, 8 m/s2",Lankershim I3: Box NE quadrant,48,254.42343654630744,0.01925207222934826,16
-"k=2, 8 m/s2",Lankershim I4: Box SE quadrant,45,252.72610334734125,0.01912363602163349,17
-"k=2, 8 m/s2","Lankershim I2: North leg, stop-bar area",92,250.75898007460316,0.018974784957262725,18
-"k=2, 8 m/s2","Peachtree I1: North leg, stop-bar area",95,244.10991711386527,0.01847165426256231,19
-"k=2, 8 m/s2",Lankershim I3: Box SW quadrant,50,243.85817623038096,0.018452605177549902,20
-"k=2, 8 m/s2",Peachtree I3: Box SW quadrant,10,237.2638271612824,0.017953614650941266,21
-"k=2, 8 m/s2",Peachtree I4: Box NW quadrant,7,209.0942860041693,0.015822041992438824,22
-"k=2, 8 m/s2","Peachtree I3: South leg, stop-bar area",51,203.17491481212937,0.015374126645926576,23
-"k=2, 8 m/s2",Peachtree I5: Box SE quadrant,29,194.27868790222098,0.014700954373107852,24
-"k=2, 8 m/s2","Peachtree I1: North leg, upstream",42,191.92576283495472,0.014522909913209956,25
-"k=2, 8 m/s2","Peachtree I4: South leg, stop-bar area",21,177.5419611137484,0.01343449607277004,26
-"k=2, 8 m/s2",Lankershim I3: Box NW quadrant,32,167.40440203757865,0.012667392922946094,27
-"k=2, 8 m/s2",Peachtree I3: Box SE quadrant,54,163.02658527309305,0.012336126095876929,28
-"k=2, 8 m/s2","Lankershim I3: North leg, stop-bar area",35,161.02270224153875,0.012184493442115384,29
-"k=2, 8 m/s2",Peachtree I2: Box NW quadrant,20,140.61755710073922,0.010640448076508876,30
-"k=2, 8 m/s2","Peachtree I5: South leg, stop-bar area",62,137.2013539063702,0.010381945984323859,31
-"k=2, 8 m/s2",Peachtree I4: Box SW quadrant,10,130.1041720805169,0.009844906397912655,32
-"k=2, 8 m/s2",Peachtree I5: Box NE quadrant,7,127.40512108582712,0.009640670792082357,33
-"k=2, 8 m/s2",Lankershim I2: Box NW quadrant,27,112.28767412919832,0.008496742446945857,34
-"k=2, 8 m/s2",Lankershim I4: Box SW quadrant,16,111.161379496676,0.008411516392651521,35
-"k=2, 8 m/s2",Peachtree I3: Box NW quadrant,23,105.52824859956384,0.007985260681382415,36
-"k=2, 8 m/s2",Peachtree I1: Box SE quadrant,16,93.46135336726671,0.007072165796140271,37
-"k=2, 8 m/s2",Peachtree I5: Box SW quadrant,5,86.00385208412254,0.006507861047715818,38
-"k=2, 8 m/s2",Peachtree I5: Box NW quadrant,5,82.89900510107395,0.006272919097437405,39
-"k=2, 8 m/s2",Peachtree I2: Box SE quadrant,14,80.79350862544938,0.006113597413957256,40
-"k=2, 8 m/s2","Peachtree I2: North leg, upstream",45,73.37274901411386,0.005552072886290329,41
-"k=2, 8 m/s2","Peachtree I3: North leg, stop-bar area",31,66.29011680214515,0.005016134260628725,42
-"k=2, 8 m/s2","Lankershim I2: East leg, stop-bar area",5,59.06010398284539,0.004469043430846075,43
-"k=2, 8 m/s2",Lankershim I2: Box SE quadrant,22,49.778982474196,0.003766746409473383,44
-"k=2, 8 m/s2",Peachtree I2: Box NE quadrant,16,47.776735470020554,0.0036152375529440992,45
-"k=2, 8 m/s2","Lankershim I1: North leg, stop-bar area",54,35.212181930431925,0.0026644851554555654,46
-"k=2, 8 m/s2",Peachtree I1: Box NE quadrant,9,30.303094719340212,0.002293017405270901,47
-"k=2, 8 m/s2",Lankershim I2: Box SW quadrant,10,27.524472553178796,0.0020827606955621976,48
-"k=2, 8 m/s2","Lankershim I2: South leg, stop-bar area",87,26.37075505392523,0.001995459569025256,49
-"k=2, 8 m/s2",Peachtree I1: Box NW quadrant,23,25.285265345847083,0.0019133211994323627,50
-"k=2, 8 m/s2","Lankershim I2: South leg, upstream",23,18.646863476907637,0.0014109972232958271,51
-"k=2, 8 m/s2","Lankershim I1: North leg, upstream",20,17.60208725194003,0.0013319396190922884,52
-"k=2, 8 m/s2",Lankershim I1: Box NE quadrant,37,15.035836470334996,0.0011377529275015186,53
-"k=2, 8 m/s2",Lankershim I2: Box NE quadrant,17,13.622564694663504,0.0010308114810912755,54
-"k=2, 8 m/s2","Peachtree I4: North leg, stop-bar area",7,12.448018813484236,0.0009419342831094335,55
-"k=2, 8 m/s2","Peachtree I5: North leg, stop-bar area",2,10.183490851101102,0.0007705787802949595,56
-"k=2, 8 m/s2","Peachtree I1: South leg, stop-bar area",17,9.345942038379047,0.0007072019528414279,57
-"k=2, 8 m/s2",Lankershim I1: Box SW quadrant,1,8.900700442902927,0.000673510782436785,58
-"k=2, 8 m/s2",Lankershim I1: Box SE quadrant,3,8.405711752220649,0.0006360552785135397,59
-"k=2, 8 m/s2","Peachtree I4: South leg, upstream",7,6.734048221458761,0.0005095614795370543,60
-"k=2, 8 m/s2",Peachtree I4: Box NE quadrant,4,4.876075144846253,0.00036896974649276785,61
-"k=2, 8 m/s2","Peachtree I3: North leg, upstream",6,4.616024526733133,0.00034929186873448507,62
-"k=2, 8 m/s2","Peachtree I3: South leg, upstream",27,3.325884625924245,0.00025166773908078395,63
-"k=2, 8 m/s2",Peachtree I2: Box SW quadrant,3,0.9898806091570442,7.490368515030286e-05,64
-"k=2, 8 m/s2","Peachtree I5: South leg, upstream",11,0.11106157509468816,8.40396425208633e-06,65
-"k=2, 8 m/s2",Peachtree I1: Box SW quadrant,3,0.08061837275837765,6.1003449856095205e-06,66
-"k=2, 8 m/s2",Lankershim I1: Box NW quadrant,23,0.06446207666164341,4.8778075353048895e-06,67
-"k=2, 8 m/s2","Lankershim I2: West leg, stop-bar area",1,0.0,0.0,68
-"k=2, 8 m/s2","Peachtree I1: South leg, upstream",1,0.0,0.0,68
+"k=2, 8 m/s2",Lankershim I4: Box NW quadrant,77,1197.1916922934897,0.10709408963239016,1
+"k=2, 8 m/s2",Lankershim I4: Box NE quadrant,108,959.4806816783773,0.08582978881799723,2
+"k=2, 8 m/s2","Lankershim I3: South leg, stop-bar area",147,946.8835466439617,0.0847029193975266,3
+"k=2, 8 m/s2","Lankershim I4: South leg, upstream",226,940.3446009376089,0.08411798179556584,4
+"k=2, 8 m/s2",Lankershim I3: Box SE quadrant,39,751.3647069642984,0.06721289480391987,5
+"k=2, 8 m/s2","Lankershim I3: North leg, upstream",136,560.0423822278868,0.05009826702468237,6
+"k=2, 8 m/s2","Lankershim I4: South leg, stop-bar area",143,466.2295764685257,0.041706296805266524,7
+"k=2, 8 m/s2","Lankershim I3: South leg, upstream",62,344.2180355164246,0.03079182505690505,8
+"k=2, 8 m/s2","Peachtree I2: South leg, stop-bar area",60,332.6328995458896,0.029755483426722944,9
+"k=2, 8 m/s2","Lankershim I2: North leg, upstream",117,309.1109936004227,0.027651344950099657,10
+"k=2, 8 m/s2","Lankershim I4: North leg, stop-bar area",61,286.9141438890079,0.02566573861165524,11
+"k=2, 8 m/s2","Peachtree I2: North leg, stop-bar area",130,253.12961712866016,0.02264356333233198,12
+"k=2, 8 m/s2",Lankershim I3: Box SW quadrant,50,243.85817623038096,0.021814191955155476,13
+"k=2, 8 m/s2",Peachtree I3: Box SW quadrant,10,237.2638271612824,0.021224298277460137,14
+"k=2, 8 m/s2",Lankershim I3: Box NE quadrant,47,215.5250204867766,0.019279665913664888,15
+"k=2, 8 m/s2",Peachtree I4: Box SE quadrant,10,209.4942579038869,0.018740187538763733,16
+"k=2, 8 m/s2",Lankershim I3: Box NW quadrant,32,167.40440203757865,0.01497506385324473,17
+"k=2, 8 m/s2","Lankershim I3: North leg, stop-bar area",35,161.02270224153875,0.014404192593142,18
+"k=2, 8 m/s2","Peachtree I3: South leg, stop-bar area",49,157.74023655841276,0.014110561526081637,19
+"k=2, 8 m/s2",Peachtree I5: Box SE quadrant,27,155.72106160348122,0.013929937399637311,20
+"k=2, 8 m/s2",Peachtree I3: Box SE quadrant,52,151.07294892096783,0.013514143170987997,21
+"k=2, 8 m/s2",Peachtree I2: Box NW quadrant,19,140.61755710073922,0.01257886214962352,22
+"k=2, 8 m/s2",Peachtree I3: Box NE quadrant,17,129.32794218062088,0.011568956183892908,23
+"k=2, 8 m/s2",Peachtree I4: Box SW quadrant,7,123.09634157952023,0.011011511960362558,24
+"k=2, 8 m/s2","Peachtree I1: North leg, stop-bar area",73,120.72715221368988,0.010799577497457732,25
+"k=2, 8 m/s2",Lankershim I4: Box SW quadrant,16,111.161379496676,0.00994387683786126,26
+"k=2, 8 m/s2",Lankershim I2: Box NW quadrant,26,108.9883318161845,0.00974948811584784,27
+"k=2, 8 m/s2",Peachtree I3: Box NW quadrant,23,105.52824859956384,0.009439968375173378,28
+"k=2, 8 m/s2",Lankershim I4: Box SE quadrant,44,95.91177578826452,0.00857973236799913,29
+"k=2, 8 m/s2","Lankershim I2: North leg, stop-bar area",75,91.84998085934588,0.008216386854506073,30
+"k=2, 8 m/s2","Peachtree I4: South leg, stop-bar area",16,91.0672575732994,0.0081463687961677,31
+"k=2, 8 m/s2","Peachtree I5: South leg, stop-bar area",57,86.27733961429324,0.007717889458618265,32
+"k=2, 8 m/s2",Peachtree I5: Box SW quadrant,4,85.50489333392422,0.0076487907238721444,33
+"k=2, 8 m/s2","Peachtree I1: North leg, upstream",35,84.84270500731424,0.007589555050537631,34
+"k=2, 8 m/s2",Peachtree I5: Box NW quadrant,5,82.89900510107395,0.0074156825008721795,35
+"k=2, 8 m/s2",Peachtree I2: Box SE quadrant,12,80.79350862544938,0.0072273365327764185,36
+"k=2, 8 m/s2","Peachtree I2: North leg, upstream",43,73.18750963549606,0.00654694629717976,37
+"k=2, 8 m/s2","Peachtree I3: North leg, stop-bar area",27,55.36659473121802,0.004952786673140137,38
+"k=2, 8 m/s2",Peachtree I5: Box NE quadrant,5,51.54686636336196,0.004611095083704785,39
+"k=2, 8 m/s2",Lankershim I2: Box SE quadrant,22,49.778982474196,0.004452950054045171,40
+"k=2, 8 m/s2","Lankershim I1: North leg, stop-bar area",54,35.212181930431925,0.003149885345917725,41
+"k=2, 8 m/s2","Lankershim I2: East leg, stop-bar area",4,31.489411804526938,0.002816867099875039,42
+"k=2, 8 m/s2",Peachtree I1: Box NE quadrant,9,30.303094719340212,0.002710745791924735,43
+"k=2, 8 m/s2",Lankershim I2: Box SW quadrant,10,27.524472553178796,0.002462185754937369,44
+"k=2, 8 m/s2",Peachtree I2: Box NE quadrant,9,27.41275518253867,0.0024521921422337024,45
+"k=2, 8 m/s2","Lankershim I2: South leg, stop-bar area",87,26.37075505392523,0.0023589806240708003,46
+"k=2, 8 m/s2",Peachtree I1: Box NW quadrant,19,22.573462422951096,0.0020192960104874107,47
+"k=2, 8 m/s2","Lankershim I2: South leg, upstream",22,18.646863476907637,0.0016680443753608464,48
+"k=2, 8 m/s2","Lankershim I1: North leg, upstream",20,17.60208725194003,0.0015745845231060068,49
+"k=2, 8 m/s2","Peachtree I2: South leg, upstream",21,16.210999772097196,0.0014501455980685427,50
+"k=2, 8 m/s2",Lankershim I1: Box NE quadrant,37,15.035836470334996,0.0013450220453561806,51
+"k=2, 8 m/s2",Lankershim I2: Box NE quadrant,17,13.622564694663504,0.0012185986369805855,52
+"k=2, 8 m/s2","Peachtree I4: North leg, stop-bar area",6,12.283809134473449,0.001098841033514267,53
+"k=2, 8 m/s2",Peachtree I1: Box SE quadrant,13,11.853482093261622,0.0010603463772119888,54
+"k=2, 8 m/s2","Peachtree I5: North leg, stop-bar area",2,10.183490851101102,0.0009109582776081356,55
+"k=2, 8 m/s2","Peachtree I1: South leg, stop-bar area",16,9.345942038379047,0.0008360358335262494,56
+"k=2, 8 m/s2",Lankershim I1: Box SW quadrant,1,8.900700442902927,0.0007962070044081314,57
+"k=2, 8 m/s2",Lankershim I1: Box SE quadrant,3,8.405711752220649,0.000751928077693067,58
+"k=2, 8 m/s2","Peachtree I4: South leg, upstream",7,6.734048221458761,0.0006023903844806724,59
+"k=2, 8 m/s2",Peachtree I4: Box NE quadrant,4,4.876075144846253,0.0004361864787217536,60
+"k=2, 8 m/s2","Peachtree I3: North leg, upstream",6,4.616024526733133,0.00041292380125377664,61
+"k=2, 8 m/s2","Peachtree I3: South leg, upstream",27,3.325884625924245,0.0002975150834478075,62
+"k=2, 8 m/s2",Peachtree I2: Box SW quadrant,3,0.9898806091570442,8.854919672833913e-05,63
+"k=2, 8 m/s2","Peachtree I5: South leg, upstream",11,0.11106157509468816,9.934948892870498e-06,64
+"k=2, 8 m/s2",Lankershim I1: Box NW quadrant,23,0.06446207666164341,5.7664177427315965e-06,65
+"k=2, 8 m/s2",Peachtree I1: Box SW quadrant,2,0.06340368144338114,5.671739611317295e-06,66
+"k=2, 8 m/s2",Peachtree I4: Box NW quadrant,6,0.0,0.0,67
+"k=2, 8 m/s2","Lankershim I2: West leg, stop-bar area",1,0.0,0.0,67
+"k=2, 8 m/s2","Peachtree I1: South leg, upstream",1,0.0,0.0,67
